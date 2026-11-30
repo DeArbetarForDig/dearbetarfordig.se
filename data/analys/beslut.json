@@ -1,5 +1,5 @@
 {
-  "genererad": "2026-11-24",
+  "genererad": "2026-11-30",
   "källa": "data/graf/{kf,ks}-*.json (KF- och KS-protokoll + handlingar)",
   "metod": "deterministisk härledning + regex, ingen modellbedömning",
   "antal": 1504,
@@ -174,6 +174,78 @@
       "utfall": null,
       "analyserbar": false,
       "skäl": "procedurell"
+    },
+    {
+      "ärendeNr": "SLK-2026-01049",
+      "rubrik": "Förslag till budget 2027 och flerårsplaner 2028-2029 – nu fråga om fastställande av skattesats",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§701",
+          "datum": "2026-10-28",
+          "nr": "701",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-11-04-§713",
+          "datum": "2026-11-04",
+          "nr": "713",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-12-§395",
+          "datum": "2026-11-12",
+          "nr": "395",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "6dab2046de56ee55",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-11-12",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 15,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 34
+        },
+        "marginal": 9,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [
+          1253400,
+          81000,
+          32000,
+          11000,
+          6500
+        ],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
     },
     {
       "ärendeNr": "SLK-2026-00622",
@@ -787,31 +859,6 @@
       "utfall": null,
       "analyserbar": false,
       "skäl": "utan_beslutskaraktär"
-    },
-    {
-      "ärendeNr": "SLK-2026-01049",
-      "rubrik": "Förslag till budget 2027 och flerårsplaner 2028-2029 – nu fråga om fastställande av skattesats",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§701",
-          "datum": "2026-10-28",
-          "nr": "701",
-          "beslut": "beslut"
-        },
-        {
-          "id": "ks-2026-11-04-§713",
-          "datum": "2026-11-04",
-          "nr": "713",
-          "beslut": "bordläggning"
-        }
-      ],
-      "källa_hash": "de759b7f6835952e",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": false,
-      "skäl": "ej_avgjord"
     },
     {
       "ärendeNr": "SLK-2026-01013",
@@ -6153,9 +6200,15 @@
           "datum": "2026-05-28",
           "nr": "170",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-11-12-§394",
+          "datum": "2026-11-12",
+          "nr": "394",
+          "beslut": null
         }
       ],
-      "källa_hash": "c3d911fb4f42a037",
+      "källa_hash": "0cff6612bf3b718b",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -15224,9 +15277,15 @@
           "datum": "2026-10-29",
           "nr": "348",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-11-12-§393",
+          "datum": "2026-11-12",
+          "nr": "393",
+          "beslut": null
         }
       ],
-      "källa_hash": "497f58e96d5393c0",
+      "källa_hash": "05faeb6e084233cd",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
