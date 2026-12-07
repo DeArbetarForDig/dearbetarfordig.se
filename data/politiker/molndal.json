@@ -1,12 +1,12 @@
 {
   "kommun": "molndal",
   "källa": "https://molndal.tromanpublik.se/",
-  "hämtad": "2026-11-30T19:02:18.591Z",
+  "hämtad": "2026-12-07T19:06:06.654Z",
   "mandatperiod": {
     "från": "2022-10-15",
     "till": "2026-10-14"
   },
-  "antal": 227,
+  "antal": 228,
   "politiker": [
     {
       "id": "ed8b6e96-cdef-4212-8d91-7713b2086cd3",
@@ -90,6 +90,13 @@
       "email": "jacob.wihlborg@molndal.se",
       "uppdrag": [
         {
+          "organisation": "Räddningstjänsten Storgöteborg, förbundsfullmäktige",
+          "organisationId": "80b3b6c1-ada2-4b77-b29b-ae4d622f1627",
+          "roll": "Ledamot",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
+        },
+        {
           "organisation": "Arbetsutskottet",
           "organisationId": "4ae63ab2-94b3-484b-b3b3-e9a018c10147",
           "roll": "Ledamot",
@@ -130,6 +137,13 @@
           "roll": "Ersättare",
           "från": "2026-10-21",
           "till": "2030-10-15"
+        },
+        {
+          "organisation": "Mölndalsåns vattenråd",
+          "organisationId": "5b5f794e-04d4-41d9-93ec-f3c68d4364e5",
+          "roll": "Ledamot",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
         },
         {
           "organisation": "Kommunstyrelsen",
@@ -921,7 +935,7 @@
       "närstående": null
     },
     {
-      "id": "878587f5-8338-4f3e-a773-193978b992d3",
+      "id": "4723a379-84b7-46ff-83d8-f0aa9fe2fa4e",
       "förnamn": "",
       "efternamn": "Vakant",
       "parti": "M",
@@ -1163,6 +1177,13 @@
           "roll": "Ersättare",
           "från": "2026-10-15",
           "till": "2030-10-14"
+        },
+        {
+          "organisation": "Kungsbackaåns vattenvårdsförbund",
+          "organisationId": "6473eaa5-7555-4cdf-8535-8df9f7b725c9",
+          "roll": "Ledamot",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
         },
         {
           "organisation": "Miljönämnden",
@@ -2089,6 +2110,13 @@
           "till": "2030-10-14"
         },
         {
+          "organisation": "Räddningstjänsten Storgöteborg, förbundsfullmäktige",
+          "organisationId": "80b3b6c1-ada2-4b77-b29b-ae4d622f1627",
+          "roll": "Ersättare",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
+        },
+        {
           "organisation": "Kommunfullmäktige",
           "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
           "roll": "Ledamot",
@@ -2303,6 +2331,13 @@
           "roll": "Vice ordförande",
           "från": "2023-01-01",
           "till": "2026-12-31"
+        },
+        {
+          "organisation": "Mölndalsåns vattenråd",
+          "organisationId": "5b5f794e-04d4-41d9-93ec-f3c68d4364e5",
+          "roll": "Ersättare",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
         },
         {
           "organisation": "Utskottet för social hållbarhet, näringsliv och arbetsgivarfrågor",
@@ -4019,6 +4054,13 @@
           "till": "2026-12-31"
         },
         {
+          "organisation": "Räddningstjänsten Storgöteborg, förbundsfullmäktige",
+          "organisationId": "80b3b6c1-ada2-4b77-b29b-ae4d622f1627",
+          "roll": "Revisor",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
+        },
+        {
           "organisation": "Förbo AB, styrelsen",
           "organisationId": "cc4811e3-8f07-401a-97af-0047fb53748f",
           "roll": "Lekmannarevisor",
@@ -4660,6 +4702,13 @@
       "parti": "C",
       "email": "birgit.jonsson@molndal.se",
       "uppdrag": [
+        {
+          "organisation": "Kungsbackaåns vattenvårdsförbund",
+          "organisationId": "6473eaa5-7555-4cdf-8535-8df9f7b725c9",
+          "roll": "Ersättare",
+          "från": "2026-12-01",
+          "till": "2030-11-30"
+        },
         {
           "organisation": "Nämndemän",
           "organisationId": "6697dede-1a85-4f5c-8241-0f28883b5273",
@@ -6652,6 +6701,25 @@
       ],
       "mandatperioder": [],
       "närstående": null
+    },
+    {
+      "id": "878587f5-8338-4f3e-a773-193978b992d3",
+      "förnamn": "",
+      "efternamn": "Vakant",
+      "parti": "M",
+      "email": null,
+      "uppdrag": [
+        {
+          "organisation": "Kommunfullmäktige",
+          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
+          "roll": "Ledamot",
+          "från": "2026-11-19",
+          "till": "2030-10-14"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null,
+      "historisk": true
     },
     {
       "id": "b1eed711-b82b-4c65-acc7-f757fdcabbf4",
