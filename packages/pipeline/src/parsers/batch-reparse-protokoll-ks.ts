@@ -15,9 +15,11 @@ const PARSER = join(import.meta.dirname, 'parse-protokoll-ks.ts')
 mkdirSync(TMP_DIR, { recursive: true })
 
 // Kommunen namnger filerna olika: "Protokoll_20261104.pdf", "Protokoll_ 20260318.pdf",
-// "Protokoll_20261014.pub.pdf", "Protokoll Kommunstyrelsen 20260218_Bortredigerad.pdf".
+// "Protokoll_20261014.pub.pdf", "Protokoll Kommunstyrelsen 20260218_Bortredigerad.pdf",
+// "Protokoll_20261125_signerad.pub.pdf", "Protokoll_20261111_.signerad.pub.pdf".
 // Inte Snabbprotokoll, och inte _OJ (omedelbart justerade paragrafer, en delmängd).
-const ÄR_PROTOKOLL = /^protokoll[_ ]+(kommunstyrelsen )?\d+(\.pub|_bortredigerad)?\.pdf$/i
+const ÄR_PROTOKOLL =
+  /^protokoll[_ ]+(kommunstyrelsen )?\d+(_?\.?signerad)?(\.pub|_bortredigerad)?\.pdf$/i
 
 function getProtokollUrls(): Array<{ datum: string; url: string }> {
   const urls: Array<{ datum: string; url: string }> = []
