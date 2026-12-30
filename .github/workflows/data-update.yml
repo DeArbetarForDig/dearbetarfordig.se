@@ -42,7 +42,10 @@ jobs:
       - name: Scrape politiker (Mölndal)
         run: npx tsx packages/pipeline/src/scrapers/alla-fortroendevalda.ts molndal
 
+      # molndal.se times out from GitHub runners too (2026-12-28: ETIMEDOUT)
+      # — same rule as the protocol step below: must not block Göteborg.
       - name: Scrape sammanträden (Mölndal)
+        continue-on-error: true
         run: npx tsx packages/pipeline/src/scrapers/moten-molndal.ts
 
       # KF/KS protocols: inventory (webbdiariet API + stored archive list),
@@ -59,6 +62,7 @@ jobs:
       # cheap to re-run weekly so a new year shows up without a manual step.
       # Kolada pairs KPIs with each nämnd's kommunbidrag, so it runs after.
       - name: Parse budget + utfall (Mölndal)
+        continue-on-error: true
         run: npx tsx packages/pipeline/src/parsers/parse-ekonomi-molndal.ts
 
       - name: Kolada trender (Göteborg, Mölndal)
@@ -76,7 +80,10 @@ jobs:
         run: npx tsx packages/pipeline/src/scrapers/enrich-mandatperioder.ts
 
       - name: Scrape handlingar
-        run: pnpm scrape:handlingar
+        run: |
+          pnpm scrape:handlingar
+          # January–March: the city still publishes last year's protocols
+          if [ "$(date +%-m)" -le 3 ]; then pnpm scrape:handlingar $(($(date +%Y) - 1)); fi
 
       # scrape:handlingar only writes an index of document URLs — nothing
       # downloaded the actual PDFs, so "Parse new protokoll" below always
@@ -102,7 +109,9 @@ jobs:
       # in here, so data/graf/ks-*.json silently stopped at 2026-06-17
       # (noticed 2026-10-02). --only-new keeps already-parsed meetings as-is.
       - name: Scrape KS-handlingar
-        run: npx tsx packages/pipeline/src/scrapers/handlingar-ks.ts
+        run: |
+          npx tsx packages/pipeline/src/scrapers/handlingar-ks.ts
+          if [ "$(date +%-m)" -le 3 ]; then npx tsx packages/pipeline/src/scrapers/handlingar-ks.ts $(($(date +%Y) - 1)); fi
 
       - name: Parse new KS protokoll
         run: npx tsx packages/pipeline/src/parsers/batch-reparse-protokoll-ks.ts --only-new

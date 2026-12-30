@@ -26,6 +26,7 @@ import { execSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { årSedan } from '../ar'
 
 const DATA_DIR = join(import.meta.dirname, '../../../../data')
 const TMP_DIR = join(import.meta.dirname, '../../../../.tmp')
@@ -115,7 +116,8 @@ export function parseBilagorText(text: string, källa = '<text>'): Votering[] {
     const antal = {
       ja: Number.parseInt(jaMatch[1]),
       nej: Number.parseInt(bilaga.match(/Antal Nej:\s*(\d+)/)?.[1] || '0'),
-      avstår: Number.parseInt(bilaga.match(/Antal Avstår:\s*(\d+)/)?.[1] || '0'),
+      // Since 2026-11-26: "Antal Avstår (räknas för sig): 4"
+      avstår: Number.parseInt(bilaga.match(/Antal Avstår[^:\n]*:\s*(\d+)/)?.[1] || '0'),
       frånvarande: Number.parseInt(bilaga.match(/Antal Frånv\w*:\s*(\d+)/)?.[1] || '0'),
     }
     const förväntat = antal.ja + antal.nej + antal.avstår + antal.frånvarande
@@ -183,7 +185,7 @@ export function findParagraf(
 
 function getProtokoll(): Array<{ datum: string; url: string }> {
   const found = new Map<string, string>()
-  for (const year of ['2023', '2024', '2025', '2026']) {
+  for (const year of årSedan(2023)) {
     const path = join(DATA_DIR, `beslut/kf-handlingar-${year}.json`)
     if (!existsSync(path)) continue
     const data = JSON.parse(readFileSync(path, 'utf-8'))

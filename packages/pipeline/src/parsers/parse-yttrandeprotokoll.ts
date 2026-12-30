@@ -30,6 +30,7 @@
 import { execSync } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { årSedan } from '../ar'
 
 // Typdef för grafsektionen
 interface GrafParagraf {
@@ -585,7 +586,7 @@ function getYttrandeUrls(years?: string[]): { datum: string; url: string }[] {
   const DATA_DIR = join(ROOT, 'data')
 
   const result: { datum: string; url: string }[] = []
-  const targetYears = years || ['2023', '2024', '2025', '2026']
+  const targetYears = years || årSedan(2023)
 
   for (const year of targetYears) {
     const path = join(DATA_DIR, `beslut/kf-handlingar-${year}.json`)
@@ -593,7 +594,7 @@ function getYttrandeUrls(years?: string[]): { datum: string; url: string }[] {
     const data = JSON.parse(readFileSync(path, 'utf-8'))
     for (const s of data.sammanträden || []) {
       for (const h of s.handlingar || []) {
-        if (h.titel?.includes('Yttrandeprotokoll')) {
+        if (h.titel?.toLowerCase().includes('yttrandeprotokoll')) {
           result.push({ datum: s.datum, url: h.url })
           break
         }
@@ -696,9 +697,9 @@ async function main() {
   } else if (allFlag) {
     meetings = getYttrandeUrls()
   } else {
-    // Default: current year
-    const year = new Date().getFullYear().toString()
-    meetings = getYttrandeUrls([year])
+    // Default: current and previous year — yttrandeprotokoll are published
+    // weeks after the meeting, so December's arrive in the new year
+    meetings = getYttrandeUrls(årSedan(new Date().getFullYear() - 1))
   }
 
   console.log(`\n📝 Parsear ${meetings.length} yttrandeprotokoll...\n`)

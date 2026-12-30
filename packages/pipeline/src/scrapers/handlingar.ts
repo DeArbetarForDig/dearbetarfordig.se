@@ -72,9 +72,11 @@ async function main() {
     // First pass: get list of meeting dates
     await submitForm(page, year)
     const pageText = await page.evaluate(() => document.body.innerText)
-    const meetingDates = [...pageText.matchAll(/Sammanträde\s+(\d{4}-\d{2}-\d{2})/g)].map(
-      (m) => m[1],
-    )
+    const meetingDates = [...pageText.matchAll(/Sammanträde\s+(\d{4}-\d{2}-\d{2})/g)]
+      .map((m) => m[1])
+      .filter((d) => d.startsWith(year))
+    // Leave the stored file alone rather than overwrite a year with nothing
+    if (meetingDates.length === 0) throw new Error(`Inga sammanträden för ${year}`)
     console.log(`   ${meetingDates.length} sammanträden\n`)
 
     const sammanträden: Sammanträde[] = []

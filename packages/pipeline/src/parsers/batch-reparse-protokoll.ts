@@ -5,6 +5,7 @@
 import { execSync } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { årSedan } from '../ar'
 
 const DATA_DIR = join(import.meta.dirname, '../../../../data')
 const TMP_DIR = join(import.meta.dirname, '../../../../.tmp')
@@ -19,7 +20,7 @@ interface Sammanträde {
 
 function getProtokollUrls(): Array<{ datum: string; url: string }> {
   const urls: Array<{ datum: string; url: string }> = []
-  for (const year of ['2023', '2024', '2025', '2026']) {
+  for (const year of årSedan(2023)) {
     const path = join(DATA_DIR, `beslut/kf-handlingar-${year}.json`)
     if (!existsSync(path)) continue
     const data = JSON.parse(readFileSync(path, 'utf-8'))
