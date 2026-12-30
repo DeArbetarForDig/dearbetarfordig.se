@@ -1,9 +1,1299 @@
 {
-  "genererad": "2026-12-11",
+  "genererad": "2026-12-30",
   "källa": "data/graf/{kf,ks}-*.json (KF- och KS-protokoll + handlingar)",
   "metod": "deterministisk härledning + regex, ingen modellbedömning",
-  "antal": 1530,
+  "antal": 1559,
   "ärenden": [
+    {
+      "ärendeNr": "SLK-2026-00997",
+      "rubrik": "Prioriterad utbyggnadsordning för Göteborg",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§807",
+          "datum": "2026-12-16",
+          "nr": "807",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "f3cd1bc3217902c3",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-01062",
+      "rubrik": "Redovisning av uppdrag om fixartjänst utan behovsprövning",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§808",
+          "datum": "2026-12-16",
+          "nr": "808",
+          "beslut": "tillstyrkan_kf"
+        }
+      ],
+      "källa_hash": "4714b154173c65ee",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "tillstyrkan_kf",
+        "beslutsdatum": "2026-12-16",
+        "första_behandling": "2026-12-16",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01088",
+      "rubrik": "Hemställan från nämnden för funktionsstöd om beslut om avvikelser från bestämmelserna om elva timmars dygnsvila",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§810",
+          "datum": "2026-12-16",
+          "nr": "810",
+          "beslut": "beslut"
+        }
+      ],
+      "källa_hash": "2be2828871248ee1",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-12-16",
+        "första_behandling": "2026-12-16",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00623",
+      "rubrik": "Göteborgs Stads lokalförsörjningsplan 2027",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§811",
+          "datum": "2026-12-16",
+          "nr": "811",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "1b91f5cded3e342c",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-01110",
+      "rubrik": "Hemställan om kommunal borgen från Chalmers Studentbostäder och Stiftelsen Göteborgs Studentbostäder för finansiering av studentbostadsförsörjning i Göteborg",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§812",
+          "datum": "2026-12-16",
+          "nr": "812",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "e7b81bd0d23425a9",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2025-00125",
+      "rubrik": "Redovisning av uppdrag att genomföra en kartläggning och forskningsstudie för att undersöka det genomsnittliga ordförrådet hos barn i förskolor och skolor",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§813",
+          "datum": "2026-12-16",
+          "nr": "813",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "c6b1c41f1c12b794",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-00713",
+      "rubrik": "Motion av Agneta Kjaerbeck (SD) och Emma Altenhammar (SD) om att avskaffa religiöst motiverad specialkost inom Göteborgs Stads utbildningsförvaltningar",
+      "organ": "ks",
+      "initiativ_parti": "SD",
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§815",
+          "datum": "2026-12-16",
+          "nr": "815",
+          "beslut": "avslag"
+        }
+      ],
+      "källa_hash": "a1c1784c2e042018",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-12-16",
+        "första_behandling": "2026-12-16",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00731",
+      "rubrik": "Motion av Hampus Magnusson (M), Anneli Rhedin (M) och Zagros Hama (M) om att möjliggöra nya utomhustennisbanor för Göteborgs Lawn Tennisklubb (GLTK)",
+      "organ": "ks",
+      "initiativ_parti": "M",
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§816",
+          "datum": "2026-12-16",
+          "nr": "816",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "975f31d3ddad0cfc",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2025-01268",
+      "rubrik": "Motion av Emma Altenhammar (SD) om att upphandla mottagnings- och slakterikapacitet för vildsvin och ta fram en arvodesmodell för lokala jägare",
+      "organ": "ks",
+      "initiativ_parti": "SD",
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§817",
+          "datum": "2026-12-16",
+          "nr": "817",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "081d8bb407f93bd8",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-00839",
+      "rubrik": "Remiss från Socialdepartementet - En reform av den statliga barn- och ungdomsvården (SOU 2026:52)",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§818",
+          "datum": "2026-12-16",
+          "nr": "818",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "f44bafddf965eae4",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "utan_beslutskaraktär"
+    },
+    {
+      "ärendeNr": "SLK-2026-01224",
+      "rubrik": "Yrkande från SD om evenemang, aktiviteter och festivitet i Göteborg under fotbolls-VM för damer 2027",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§826",
+          "datum": "2026-12-16",
+          "nr": "826",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "0efbe4dc5a09d030",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-01258",
+      "rubrik": "Laglighetsprövning enligt kommunallagen - Överklagande av beslut att avveckla LOV inom hemtjänsten",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-16-§832",
+          "datum": "2026-12-16",
+          "nr": "832",
+          "beslut": "beslut"
+        }
+      ],
+      "källa_hash": "454387b8d5a13d3b",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-12-16",
+        "första_behandling": "2026-12-16",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01166",
+      "rubrik": "Bestämmande av antal ledamöter och ersättare i kommunstyrelsen samt kommunalråd för åren 2027-2030",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "kf-2026-12-10-§440",
+          "datum": "2026-12-10",
+          "nr": "440",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§445",
+          "datum": "2026-12-10",
+          "nr": "445",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "ec1de8b6d0a75182",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-01167",
+      "rubrik": "Val av ordförande i kommunstyrelsen för åren 2027–2030",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "kf-2026-12-10-§442",
+          "datum": "2026-12-10",
+          "nr": "442",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "899c02e9a42d469e",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "procedurell"
+    },
+    {
+      "ärendeNr": "SLK-2026-01168",
+      "rubrik": "Val av kommunstyrelsens förste vice ordförande för tiden 2027–2030",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "kf-2026-12-10-§443",
+          "datum": "2026-12-10",
+          "nr": "443",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "02ca5fc120a898cd",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "procedurell"
+    },
+    {
+      "ärendeNr": "SLK-2026-01169",
+      "rubrik": "Val av kommunstyrelsens andre vice ordförande för tiden 2027-2030",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "kf-2026-12-10-§444",
+          "datum": "2026-12-10",
+          "nr": "444",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "ed50fc02decc0811",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "procedurell"
+    },
+    {
+      "ärendeNr": "SLK-2026-01063",
+      "rubrik": "Hemställan från Gryaab AB om Bollebygds kommuns utträde",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§778",
+          "datum": "2026-12-09",
+          "nr": "778",
+          "beslut": "tillstyrkan_kf"
+        }
+      ],
+      "källa_hash": "d50973423d61570b",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "tillstyrkan_kf",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01064",
+      "rubrik": "Bemyndigande till exploateringsnämnden att förvärva fastigheten Annedal 20:2",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§780",
+          "datum": "2026-12-09",
+          "nr": "780",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§821",
+          "datum": "2026-12-16",
+          "nr": "821",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "31d7fb8e300a9dd8",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-00998",
+      "rubrik": "Inriktningsbeslut avseende investering i Otterhällans befolkningsskyddsrum",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§781",
+          "datum": "2026-12-09",
+          "nr": "781",
+          "beslut": "tillstyrkan_kf"
+        }
+      ],
+      "källa_hash": "7d7bcf2bff3d8a3c",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "tillstyrkan_kf",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [
+          410
+        ],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00081",
+      "rubrik": "Redovisning av uppdrag att föreslå förflyttning av kommunala huvudkontor och verksamheter till nordost",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§782",
+          "datum": "2026-12-09",
+          "nr": "782",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "ea7b0d921daaa197",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-01082",
+      "rubrik": "Nominering av ledamot till Kommuninvest ekonomisk förening",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§785",
+          "datum": "2026-12-09",
+          "nr": "785",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§823",
+          "datum": "2026-12-16",
+          "nr": "823",
+          "beslut": "beslut"
+        }
+      ],
+      "källa_hash": "b0f1b1ad02adb299",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "procedurell"
+    },
+    {
+      "ärendeNr": "SLK-2026-01037",
+      "rubrik": "Uppräkning av förrättningsarvoden för förtroendevalda för år 2027",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§786",
+          "datum": "2026-12-09",
+          "nr": "786",
+          "beslut": "beslut"
+        }
+      ],
+      "källa_hash": "ad26a3e2640519da",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00664",
+      "rubrik": "Motion av Eva Flyborg (L) och Kristina Bergman Alme (L) om stärkt trygghet och skydd mot sexuella övergrepp inom äldreomsorgen",
+      "organ": "ks",
+      "initiativ_parti": "L",
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§788",
+          "datum": "2026-12-09",
+          "nr": "788",
+          "beslut": "avslag"
+        }
+      ],
+      "källa_hash": "c833cd6eeba6f9d8",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00426",
+      "rubrik": "Motion av Emmyly Bönfors (C) och Hans Arby (C) om tågstopp i Säve",
+      "organ": "ks",
+      "initiativ_parti": "C",
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§789",
+          "datum": "2026-12-09",
+          "nr": "789",
+          "beslut": "avslag"
+        }
+      ],
+      "källa_hash": "43bff0c41d224040",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00433",
+      "rubrik": "Motion av Jörgen Fogelklou (SD) och Emma Altenhammar (SD) om att avveckla arbetet med Agenda 2030",
+      "organ": "ks",
+      "initiativ_parti": "SD",
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§790",
+          "datum": "2026-12-09",
+          "nr": "790",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§824",
+          "datum": "2026-12-16",
+          "nr": "824",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "152e2f221072d315",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "ej_avgjord"
+    },
+    {
+      "ärendeNr": "SLK-2026-00845",
+      "rubrik": "Remiss från Utbildningsdepartementet - Betänkandet En ny speciallärarutbildning (SOU 2026:50)",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§791",
+          "datum": "2026-12-09",
+          "nr": "791",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "e9909f9e2e68021f",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "utan_beslutskaraktär"
+    },
+    {
+      "ärendeNr": "SLK-2026-00861",
+      "rubrik": "Remiss från Socialdepartementet - Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte (Ds 2026:18)",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§792",
+          "datum": "2026-12-09",
+          "nr": "792",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "c9b4e29caad86d00",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": false,
+      "skäl": "utan_beslutskaraktär"
+    },
+    {
+      "ärendeNr": "SLK-2026-01197",
+      "rubrik": "Genomförandeplan 2027",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§797",
+          "datum": "2026-12-09",
+          "nr": "797",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "83acade2622fbd6f",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "delad",
+        "votering": {
+          "ja": 7,
+          "nej": 6,
+          "avstår": 0,
+          "proposition": "Ja för bifall och Nej för avslag på yrkandet från S, V och MP.",
+          "jaBetyder": "bifall",
+          "nejBetyder": "avslag",
+          "verified": true
+        },
+        "marginal": 1,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01144",
+      "rubrik": "Stadsrevisionens kommande granskning av stadens arbete med den sverigefinska minoritetens rättigheter",
+      "organ": "ks",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-12-09-§802",
+          "datum": "2026-12-09",
+          "nr": "802",
+          "beslut": "beslut"
+        }
+      ],
+      "källa_hash": "e697943974a2cab1",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-12-09",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01143",
+      "rubrik": "Rapportsammandrag från stadsrevisionen - Implementering av lex Lilla hjärtat",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-25-§775",
+          "datum": "2026-11-25",
+          "nr": "775",
+          "beslut": "beslut"
+        },
+        {
+          "id": "kf-2026-11-26-§399",
+          "datum": "2026-11-26",
+          "nr": "399",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "a230a6101dee1086",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-11-25",
+        "första_behandling": "2026-11-25",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01015",
+      "rubrik": "Antagande av detaljplan för bostäder vid Långedrags båtvarv inom stadsdelen Älvsborg",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-25-§746",
+          "datum": "2026-11-25",
+          "nr": "746",
+          "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-12-10-§447",
+          "datum": "2026-12-10",
+          "nr": "447",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "40b33d77e21b4a79",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "tillstyrkan_kf",
+        "beslutsdatum": "2026-11-25",
+        "första_behandling": "2026-11-25",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01022",
+      "rubrik": "Kommunalförbundet Tolkförmedling Västs delårsrapport 2026",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-25-§747",
+          "datum": "2026-11-25",
+          "nr": "747",
+          "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-12-10-§449",
+          "datum": "2026-12-10",
+          "nr": "449",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "1083be6a73453f47",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "rutinärende"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
+        "första_behandling": "2026-11-25",
+        "handläggningsdagar": 15,
+        "bordlagd_antal": 0,
+        "enighet": "delad",
+        "votering": {
+          "ja": 74,
+          "nej": 7
+        },
+        "marginal": 67,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 1
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00630",
+      "rubrik": "Revidering av reglemente för Göteborgs Stads stadsmiljönämnd samt uppdrag med anledning av ny lag om avgift för områdessamverkan",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-25-§748",
+          "datum": "2026-11-25",
+          "nr": "748",
+          "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-12-10-§450",
+          "datum": "2026-12-10",
+          "nr": "450",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "4926dfee6a05aa8d",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "tillstyrkan_kf",
+        "beslutsdatum": "2026-11-25",
+        "första_behandling": "2026-11-25",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-01005",
+      "rubrik": "Göteborgs Stads riktlinje för lätta och tunga fordon samt arbetsmaskiner",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-25-§751",
+          "datum": "2026-11-25",
+          "nr": "751",
+          "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-12-10-§452",
+          "datum": "2026-12-10",
+          "nr": "452",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "65f564e7949f19dc",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
+        "första_behandling": "2026-11-25",
+        "handläggningsdagar": 15,
+        "bordlagd_antal": 0,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00656",
+      "rubrik": "Motion av Mattias Tykesson (M), Hampus Magnusson (M) och Anneli Rhedin (M) om att återinföra valfrihet vid externa konferenser och julbord för Göteborgs Stads anställda",
+      "organ": "kf",
+      "initiativ_parti": "M",
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-25-§753",
+          "datum": "2026-11-25",
+          "nr": "753",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-12-10-§466",
+          "datum": "2026-12-10",
+          "nr": "466",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "13efb8d0f97a56ad",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-11-25",
+        "första_behandling": "2026-11-25",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 7,
+          "nej": 6,
+          "avstår": 0,
+          "proposition": "Ja för bifall till Jonas Attenius yrkande. Nej för bifall till Hampus Magnussons yrkande",
+          "jaBetyder": "bifall",
+          "nejBetyder": "bifall",
+          "verified": true
+        },
+        "marginal": 1,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
     {
       "ärendeNr": "SLK-2026-01024",
       "rubrik": "Aktualitetsprövning av stadsledningskontorets förvaltningsinterna styrande dokument 2026",
@@ -66,28 +1356,21 @@
           "datum": "2026-11-25",
           "nr": "745",
           "beslut": "bordläggning"
-        }
-      ],
-      "källa_hash": "054ac2fca047437e",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": false,
-      "skäl": "ej_avgjord"
-    },
-    {
-      "ärendeNr": "SLK-2026-01015",
-      "rubrik": "Antagande av detaljplan för bostäder vid Långedrags båtvarv inom stadsdelen Älvsborg",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
+        },
         {
-          "id": "ks-2026-11-25-§746",
-          "datum": "2026-11-25",
-          "nr": "746",
-          "beslut": "tillstyrkan_kf"
+          "id": "ks-2026-12-09-§794",
+          "datum": "2026-12-09",
+          "nr": "794",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§820",
+          "datum": "2026-12-16",
+          "nr": "820",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "d5c1f773bde37f45",
+      "källa_hash": "f5b8ab330a343f98",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -96,118 +1379,16 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-11-25",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-16",
         "första_behandling": "2026-11-25",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "enig",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 0,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-01022",
-      "rubrik": "Kommunalförbundet Tolkförmedling Västs delårsrapport 2026",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
-        {
-          "id": "ks-2026-11-25-§747",
-          "datum": "2026-11-25",
-          "nr": "747",
-          "beslut": "tillstyrkan_kf"
-        }
-      ],
-      "källa_hash": "c507bfba1aa5c630",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "rutinärende"
-      },
-      "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-11-25",
-        "första_behandling": "2026-11-25",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "delad",
+        "handläggningsdagar": 21,
+        "bordlagd_antal": 2,
+        "enighet": "okänd",
         "votering": null,
         "marginal": null,
         "antal_yrkanden": 3,
         "alternativt_yrkande": true,
-        "antal_reservationer": 1,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-00630",
-      "rubrik": "Revidering av reglemente för Göteborgs Stads stadsmiljönämnd samt uppdrag med anledning av ny lag om avgift för områdessamverkan",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
-        {
-          "id": "ks-2026-11-25-§748",
-          "datum": "2026-11-25",
-          "nr": "748",
-          "beslut": "tillstyrkan_kf"
-        }
-      ],
-      "källa_hash": "22fafe46b0df7d6d",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-11-25",
-        "första_behandling": "2026-11-25",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "enig",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 0,
-        "alternativt_yrkande": false,
         "antal_reservationer": 0,
         "antal_jäv": 0
       },
@@ -238,28 +1419,15 @@
           "datum": "2026-11-25",
           "nr": "750",
           "beslut": "bordläggning"
-        }
-      ],
-      "källa_hash": "30a83ea770eba050",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": false,
-      "skäl": "ej_avgjord"
-    },
-    {
-      "ärendeNr": "SLK-2026-01005",
-      "rubrik": "Göteborgs Stads riktlinje för lätta och tunga fordon samt arbetsmaskiner",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
+        },
         {
-          "id": "ks-2026-11-25-§751",
-          "datum": "2026-11-25",
-          "nr": "751",
-          "beslut": "tillstyrkan_kf"
+          "id": "ks-2026-12-09-§795",
+          "datum": "2026-12-09",
+          "nr": "795",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "d0393c55fc079bba",
+      "källa_hash": "41c394a433e309ff",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -268,17 +1436,17 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-11-25",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-09",
         "första_behandling": "2026-11-25",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "okänd",
+        "handläggningsdagar": 14,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
         "votering": null,
         "marginal": null,
-        "antal_yrkanden": 2,
+        "antal_yrkanden": 3,
         "alternativt_yrkande": true,
-        "antal_reservationer": 0,
+        "antal_reservationer": 1,
         "antal_jäv": 0
       },
       "underlag": {
@@ -328,65 +1496,6 @@
         "votering": null,
         "marginal": null,
         "antal_yrkanden": 0,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-00656",
-      "rubrik": "Motion av Mattias Tykesson (M), Hampus Magnusson (M) och Anneli Rhedin (M) om att återinföra valfrihet vid externa konferenser och julbord för Göteborgs Stads anställda",
-      "organ": "ks",
-      "initiativ_parti": "M",
-      "paragrafer": [
-        {
-          "id": "ks-2026-11-25-§753",
-          "datum": "2026-11-25",
-          "nr": "753",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "a9acd99849f20a37",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-11-25",
-        "första_behandling": "2026-11-25",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "delad",
-        "votering": {
-          "ja": 7,
-          "nej": 6,
-          "avstår": 0,
-          "proposition": "Ja för bifall till Jonas Attenius yrkande. Nej för bifall till Hampus Magnussons yrkande",
-          "jaBetyder": "bifall",
-          "nejBetyder": "bifall",
-          "verified": true
-        },
-        "marginal": 1,
-        "antal_yrkanden": 1,
         "alternativt_yrkande": false,
         "antal_reservationer": 0,
         "antal_jäv": 0
@@ -484,19 +1593,31 @@
       "skäl": "utan_beslutskaraktär"
     },
     {
-      "ärendeNr": "SLK-2026-01143",
-      "rubrik": "Rapportsammandrag från stadsrevisionen - Implementering av lex Lilla hjärtat",
-      "organ": "ks",
+      "ärendeNr": "SLK-2026-01091",
+      "rubrik": "Yrkande från S, V och MP angående nämndernas storlek 2027-2030",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
-          "id": "ks-2026-11-25-§775",
+          "id": "ks-2026-11-11-§734",
+          "datum": "2026-11-11",
+          "nr": "734",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-11-25-§762",
           "datum": "2026-11-25",
-          "nr": "775",
-          "beslut": "beslut"
+          "nr": "762",
+          "beslut": "bifall"
+        },
+        {
+          "id": "kf-2026-11-26-§404",
+          "datum": "2026-11-26",
+          "nr": "404",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "9a2abee8c054d6f2",
+      "källa_hash": "925cfc62ddae5dca",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -505,16 +1626,19 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "beslut",
-        "beslutsdatum": "2026-11-25",
-        "första_behandling": "2026-11-25",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "enig",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 0,
-        "alternativt_yrkande": false,
+        "beslut": "bifall",
+        "beslutsdatum": "2026-11-26",
+        "första_behandling": "2026-11-11",
+        "handläggningsdagar": 15,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 38
+        },
+        "marginal": 5,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
         "antal_reservationer": 0,
         "antal_jäv": 0
       },
@@ -537,7 +1661,7 @@
     {
       "ärendeNr": "SLK-2026-00957",
       "rubrik": "Hemställan från Göteborgs Hamn AB avseende förvärv av mark i Arendal",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -545,9 +1669,15 @@
           "datum": "2026-11-11",
           "nr": "716",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-11-26-§405",
+          "datum": "2026-11-26",
+          "nr": "405",
+          "beslut": null
         }
       ],
-      "källa_hash": "a010bf705a769c4c",
+      "källa_hash": "db5aaf441bfb0957",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -588,7 +1718,7 @@
     {
       "ärendeNr": "SLK-2026-00928",
       "rubrik": "Bemyndigande till exploateringsnämnden om förvärv av fastigheten Lindholmen 6:20 från Norra Älvstranden Utveckling AB",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -596,9 +1726,15 @@
           "datum": "2026-11-11",
           "nr": "717",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-11-26-§406",
+          "datum": "2026-11-26",
+          "nr": "406",
+          "beslut": null
         }
       ],
-      "källa_hash": "8dc047fe3ebd51e3",
+      "källa_hash": "36da93b0ad99a42d",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -641,7 +1777,7 @@
     {
       "ärendeNr": "SLK-2026-00911",
       "rubrik": "Ändringar i stadgarna för Stiftelsen Wilhelm och Martina Lundgrens Vetenskapsfond och Wilhelm och Martina Lundgrens Understödsfond",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -649,9 +1785,15 @@
           "datum": "2026-11-11",
           "nr": "718",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-11-26-§408",
+          "datum": "2026-11-26",
+          "nr": "408",
+          "beslut": null
         }
       ],
-      "källa_hash": "8f8ff0488a6f4524",
+      "källa_hash": "c0c4f288b241c588",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -692,7 +1834,7 @@
     {
       "ärendeNr": "SLK-2026-00037",
       "rubrik": "Redovisning av kommunalt partistöd för år 2025",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -700,9 +1842,15 @@
           "datum": "2026-11-11",
           "nr": "719",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-11-26-§411",
+          "datum": "2026-11-26",
+          "nr": "411",
+          "beslut": null
         }
       ],
-      "källa_hash": "419d90d5f2c87217",
+      "källa_hash": "f48b68681f9fa78d",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -741,9 +1889,72 @@
       }
     },
     {
+      "ärendeNr": "SLK-2026-00432",
+      "rubrik": "Motion av Mariette Höij (D) och Martin Wannholt (D) om att erbjuda utökad möjlighet till dusch mer än en gång per vecka, inom äldreomsorg och funktionsstöd",
+      "organ": "kf",
+      "initiativ_parti": "D",
+      "paragrafer": [
+        {
+          "id": "ks-2026-11-11-§724",
+          "datum": "2026-11-11",
+          "nr": "724",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§429",
+          "datum": "2026-11-26",
+          "nr": "429",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§465",
+          "datum": "2026-12-10",
+          "nr": "465",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "892aca622e2f4220",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-11-11",
+        "första_behandling": "2026-11-11",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 2,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
       "ärendeNr": "SLK-2026-00038",
       "rubrik": "Utbetalning av kommunalt partistöd för år 2027",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -757,9 +1968,15 @@
           "datum": "2026-11-25",
           "nr": "761",
           "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-12-10-§453",
+          "datum": "2026-12-10",
+          "nr": "453",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "fb9215a8271373ba",
+      "källa_hash": "fee54e556d3c45dc",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -768,25 +1985,20 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-11-25",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
         "första_behandling": "2026-11-11",
-        "handläggningsdagar": 14,
+        "handläggningsdagar": 29,
         "bordlagd_antal": 1,
         "enighet": "delad",
         "votering": {
-          "ja": 7,
-          "nej": 6,
-          "avstår": 0,
-          "proposition": "Ja för bifall till Marie Brynolfssons yrkande. Nej för bifall till Hampus Magnussons yrkande",
-          "jaBetyder": "bifall",
-          "nejBetyder": "bifall",
-          "verified": true
+          "ja": 43,
+          "nej": 34
         },
-        "marginal": 1,
-        "antal_yrkanden": 2,
-        "alternativt_yrkande": true,
-        "antal_reservationer": 1,
+        "marginal": 9,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
         "antal_jäv": 0
       },
       "underlag": {
@@ -928,19 +2140,37 @@
       }
     },
     {
-      "ärendeNr": "SLK-2026-00432",
-      "rubrik": "Motion av Mariette Höij (D) och Martin Wannholt (D) om att erbjuda utökad möjlighet till dusch mer än en gång per vecka, inom äldreomsorg och funktionsstöd",
+      "ärendeNr": "SLK-2025-01094",
+      "rubrik": "Motion av Mariah ben Salem Dynehäll (L) om utveckling och införande av digitalt ärendehanteringssystem för företag",
       "organ": "ks",
-      "initiativ_parti": "D",
+      "initiativ_parti": "L",
       "paragrafer": [
         {
-          "id": "ks-2026-11-11-§724",
+          "id": "ks-2026-11-11-§725",
           "datum": "2026-11-11",
-          "nr": "724",
-          "beslut": "avslag"
+          "nr": "725",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-11-25-§765",
+          "datum": "2026-11-25",
+          "nr": "765",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-09-§796",
+          "datum": "2026-12-09",
+          "nr": "796",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§825",
+          "datum": "2026-12-16",
+          "nr": "825",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "7ad2ee08c35fd132",
+      "källa_hash": "e6e2ad09b9275e92",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -949,16 +2179,16 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-11-11",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-16",
         "första_behandling": "2026-11-11",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "okänd",
+        "handläggningsdagar": 35,
+        "bordlagd_antal": 3,
+        "enighet": "enig",
         "votering": null,
         "marginal": null,
-        "antal_yrkanden": 3,
-        "alternativt_yrkande": true,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
         "antal_reservationer": 0,
         "antal_jäv": 0
       },
@@ -979,31 +2209,6 @@
       }
     },
     {
-      "ärendeNr": "SLK-2025-01094",
-      "rubrik": "Motion av Mariah ben Salem Dynehäll (L) om utveckling och införande av digitalt ärendehanteringssystem för företag",
-      "organ": "ks",
-      "initiativ_parti": "L",
-      "paragrafer": [
-        {
-          "id": "ks-2026-11-11-§725",
-          "datum": "2026-11-11",
-          "nr": "725",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-11-25-§765",
-          "datum": "2026-11-25",
-          "nr": "765",
-          "beslut": "bordläggning"
-        }
-      ],
-      "källa_hash": "866f1fe78b0b325e",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": false,
-      "skäl": "ej_avgjord"
-    },
-    {
       "ärendeNr": "SLK-2026-00810",
       "rubrik": "Remiss från Klimat- och näringslivsdepartementet - Översyn av förordningen om myndigheters klimatanpassningsarbete",
       "organ": "ks",
@@ -1021,71 +2226,6 @@
       "utfall": null,
       "analyserbar": false,
       "skäl": "utan_beslutskaraktär"
-    },
-    {
-      "ärendeNr": "SLK-2026-01091",
-      "rubrik": "Yrkande från S, V och MP angående nämndernas storlek 2027-2030",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
-        {
-          "id": "ks-2026-11-11-§734",
-          "datum": "2026-11-11",
-          "nr": "734",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-11-25-§762",
-          "datum": "2026-11-25",
-          "nr": "762",
-          "beslut": "bifall"
-        }
-      ],
-      "källa_hash": "75fcdf0429b71d91",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "bifall",
-        "beslutsdatum": "2026-11-25",
-        "första_behandling": "2026-11-11",
-        "handläggningsdagar": 14,
-        "bordlagd_antal": 1,
-        "enighet": "delad",
-        "votering": {
-          "ja": 7,
-          "nej": 6,
-          "avstår": 0,
-          "proposition": "Ja för bifall och Nej för avslag på yrkandet från S, V och MP",
-          "jaBetyder": "bifall",
-          "nejBetyder": "avslag",
-          "verified": true
-        },
-        "marginal": 1,
-        "antal_yrkanden": 1,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 1,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
     },
     {
       "ärendeNr": "SLK-2026-01086",
@@ -1301,7 +2441,7 @@
     {
       "ärendeNr": "SLK-2026-00006",
       "rubrik": "Val av 9 ledamöter och 9 ersättare till förbundsfullmäktige i kommunalförbundet Räddningstjänstförbundet Storgöteborg",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -1315,9 +2455,15 @@
           "datum": "2026-11-11",
           "nr": "723",
           "beslut": "beslut"
+        },
+        {
+          "id": "kf-2026-12-10-§438",
+          "datum": "2026-12-10",
+          "nr": "438",
+          "beslut": null
         }
       ],
-      "källa_hash": "c5e120ffa6ed9a3a",
+      "källa_hash": "617eac5f37210e5a",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -1402,9 +2548,66 @@
       }
     },
     {
+      "ärendeNr": "SLK-2026-01013",
+      "rubrik": "Stadsrevisionen - Rapportsammandrag Arbetet med att organisera och förbereda Göteborgs Stads resursfunktioner",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§709",
+          "datum": "2026-10-28",
+          "nr": "709",
+          "beslut": "beslut"
+        },
+        {
+          "id": "kf-2026-11-26-§398",
+          "datum": "2026-11-26",
+          "nr": "398",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "e8b4fffb65bd7cd9",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-10-28",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 0,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
       "ärendeNr": "SLK-2026-00622",
       "rubrik": "Göteborgs Stads delårsrapport per augusti 2026",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -1412,9 +2615,15 @@
           "datum": "2026-10-28",
           "nr": "673",
           "beslut": "bifall"
+        },
+        {
+          "id": "kf-2026-11-26-§402",
+          "datum": "2026-11-26",
+          "nr": "402",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "f3a4f27b009e509f",
+      "källa_hash": "cca560793e2cdfc2",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -1424,16 +2633,19 @@
       },
       "process": {
         "beslut": "bifall",
-        "beslutsdatum": "2026-10-28",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
+        "handläggningsdagar": 29,
         "bordlagd_antal": 0,
         "enighet": "delad",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 1,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 1,
+        "votering": {
+          "ja": 43,
+          "nej": 38
+        },
+        "marginal": 5,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
         "antal_jäv": 0
       },
       "underlag": {
@@ -1457,7 +2669,7 @@
     {
       "ärendeNr": "SLK-2026-00710",
       "rubrik": "Kompletterande budget oktober 2026",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -1477,9 +2689,15 @@
           "datum": "2026-11-25",
           "nr": "760",
           "beslut": "bifall"
+        },
+        {
+          "id": "kf-2026-11-26-§403",
+          "datum": "2026-11-26",
+          "nr": "403",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "3f2568c44ce6550b",
+      "källa_hash": "4390413240a24569",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -1489,14 +2707,17 @@
       },
       "process": {
         "beslut": "bifall",
-        "beslutsdatum": "2026-11-25",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-10-28",
-        "handläggningsdagar": 28,
+        "handläggningsdagar": 29,
         "bordlagd_antal": 2,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 2,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 34
+        },
+        "marginal": 9,
+        "antal_yrkanden": 4,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
         "antal_jäv": 0
@@ -1524,19 +2745,31 @@
       }
     },
     {
-      "ärendeNr": "SLK-2025-00123",
-      "rubrik": "Redovisning av uppdrag att i samverkan med samtliga nämnder och bolagsstyrelser utveckla det systematiska arbetsmiljöarbetet samt ta fram och sprida metoder för att förebygga sjukskrivningar",
-      "organ": "ks",
+      "ärendeNr": "SLK-2026-00631",
+      "rubrik": "Uppdrag till exploateringsnämnden, socialnämnd Centrum samt Förvaltnings AB Framtiden med anledning av ny bosättningslag",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
-          "id": "ks-2026-10-28-§675",
+          "id": "ks-2026-10-28-§676",
           "datum": "2026-10-28",
-          "nr": "675",
+          "nr": "676",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-11-11-§731",
+          "datum": "2026-11-11",
+          "nr": "731",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-11-26-§407",
+          "datum": "2026-11-26",
+          "nr": "407",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "73ba30d053b52080",
+      "källa_hash": "a005e8d47aa738d1",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -1545,14 +2778,17 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-10-28",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
+        "handläggningsdagar": 29,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 73,
+          "nej": 7
+        },
+        "marginal": 66,
         "antal_yrkanden": 2,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
@@ -1575,25 +2811,25 @@
       }
     },
     {
-      "ärendeNr": "SLK-2026-00631",
-      "rubrik": "Uppdrag till exploateringsnämnden, socialnämnd Centrum samt Förvaltnings AB Framtiden med anledning av ny bosättningslag",
-      "organ": "ks",
+      "ärendeNr": "SLK-2025-00123",
+      "rubrik": "Redovisning av uppdrag att i samverkan med samtliga nämnder och bolagsstyrelser utveckla det systematiska arbetsmiljöarbetet samt ta fram och sprida metoder för att förebygga sjukskrivningar",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
-          "id": "ks-2026-10-28-§676",
+          "id": "ks-2026-10-28-§675",
           "datum": "2026-10-28",
-          "nr": "676",
-          "beslut": "bordläggning"
+          "nr": "675",
+          "beslut": "tillstyrkan_kf"
         },
         {
-          "id": "ks-2026-11-11-§731",
-          "datum": "2026-11-11",
-          "nr": "731",
-          "beslut": "tillstyrkan_kf"
+          "id": "kf-2026-11-26-§409",
+          "datum": "2026-11-26",
+          "nr": "409",
+          "beslut": "avslag"
         }
       ],
-      "källa_hash": "e4135a9b0f2e4786",
+      "källa_hash": "3ef8c074495d8ec1",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -1602,17 +2838,344 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-11-11",
+        "beslut": "avslag",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-10-28",
-        "handläggningsdagar": 14,
-        "bordlagd_antal": 1,
+        "handläggningsdagar": 29,
+        "bordlagd_antal": 0,
         "enighet": "delad",
-        "votering": null,
-        "marginal": null,
+        "votering": {
+          "ja": 47,
+          "nej": 34
+        },
+        "marginal": 13,
         "antal_yrkanden": 2,
         "alternativt_yrkande": true,
-        "antal_reservationer": 1,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00514",
+      "rubrik": "Motion av Axel Josefson (M), Hampus Magnusson (M), Anneli Rhedin (M) och Sofie Gyllenwaldt (M) om att möjliggöra och införa strukturerade ordningsomdömen i Göteborgs kommunala grundskolor",
+      "organ": "kf",
+      "initiativ_parti": "M",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§681",
+          "datum": "2026-10-28",
+          "nr": "681",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§422",
+          "datum": "2026-11-26",
+          "nr": "422",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§457",
+          "datum": "2026-12-10",
+          "nr": "457",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "05ced4552340279c",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 43,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 55,
+          "nej": 26
+        },
+        "marginal": 29,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00501",
+      "rubrik": "Motion av Sanda Anton Henriksson (SD) och Agneta Kjaerbeck (SD) om utbildning i kost och näringslära för personal inom vård och omsorg samt funktionsstöd",
+      "organ": "kf",
+      "initiativ_parti": "SD",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§682",
+          "datum": "2026-10-28",
+          "nr": "682",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§423",
+          "datum": "2026-11-26",
+          "nr": "423",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§458",
+          "datum": "2026-12-10",
+          "nr": "458",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "5a73a64281ea6c91",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 43,
+        "bordlagd_antal": 1,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2025-01262",
+      "rubrik": "Motion av Martin Wannholt (D), Patrik Höstmad (D) och Jessica Blixt (D) om att inrätta Stiftelsen Göteborgs Ungdomsbostäder",
+      "organ": "kf",
+      "initiativ_parti": "D",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§683",
+          "datum": "2026-10-28",
+          "nr": "683",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§424",
+          "datum": "2026-11-26",
+          "nr": "424",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§459",
+          "datum": "2026-12-10",
+          "nr": "459",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "d115ba785b705614",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 43,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 47,
+          "nej": 34
+        },
+        "marginal": 13,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00423",
+      "rubrik": "Motion av Toni Orsulic (M) och Hampus Magnusson (M) om samordning för att bekämpa och förebygga råttor i Göteborg",
+      "organ": "kf",
+      "initiativ_parti": "M",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§684",
+          "datum": "2026-10-28",
+          "nr": "684",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§425",
+          "datum": "2026-11-26",
+          "nr": "425",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§460",
+          "datum": "2026-12-10",
+          "nr": "460",
+          "beslut": "bifall"
+        }
+      ],
+      "källa_hash": "b4ca89c2fbad1ffa",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 43,
+        "bordlagd_antal": 1,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 38
+        },
+        "marginal": 5,
+        "antal_yrkanden": 3,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00515",
+      "rubrik": "Motion av Axel Josefson (M), Hakan Önal (M) och Sofie Gyllenwaldt (M) om stärkt uppföljning och ansvar för elever inom introduktionsprogram (IM)",
+      "organ": "kf",
+      "initiativ_parti": "M",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-28-§685",
+          "datum": "2026-10-28",
+          "nr": "685",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§426",
+          "datum": "2026-11-26",
+          "nr": "426",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§462",
+          "datum": "2026-12-10",
+          "nr": "462",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "e3eaaa5e0b9cbaf5",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-10-28",
+        "första_behandling": "2026-10-28",
+        "handläggningsdagar": 0,
+        "bordlagd_antal": 2,
+        "enighet": "enig",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
+        "antal_reservationer": 0,
         "antal_jäv": 0
       },
       "underlag": {
@@ -1791,261 +3354,6 @@
       }
     },
     {
-      "ärendeNr": "SLK-2026-00514",
-      "rubrik": "Motion av Axel Josefson (M), Hampus Magnusson (M), Anneli Rhedin (M) och Sofie Gyllenwaldt (M) om att möjliggöra och införa strukturerade ordningsomdömen i Göteborgs kommunala grundskolor",
-      "organ": "ks",
-      "initiativ_parti": "M",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§681",
-          "datum": "2026-10-28",
-          "nr": "681",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "25fcf24251d19e10",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "delad",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 1,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 1,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-00501",
-      "rubrik": "Motion av Sanda Anton Henriksson (SD) och Agneta Kjaerbeck (SD) om utbildning i kost och näringslära för personal inom vård och omsorg samt funktionsstöd",
-      "organ": "ks",
-      "initiativ_parti": "SD",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§682",
-          "datum": "2026-10-28",
-          "nr": "682",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "5e4f63f5b09a6ee4",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 3,
-        "alternativt_yrkande": true,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2025-01262",
-      "rubrik": "Motion av Martin Wannholt (D), Patrik Höstmad (D) och Jessica Blixt (D) om att inrätta Stiftelsen Göteborgs Ungdomsbostäder",
-      "organ": "ks",
-      "initiativ_parti": "D",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§683",
-          "datum": "2026-10-28",
-          "nr": "683",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "1a99ec1f904ce447",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 2,
-        "alternativt_yrkande": true,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-00423",
-      "rubrik": "Motion av Toni Orsulic (M) och Hampus Magnusson (M) om samordning för att bekämpa och förebygga råttor i Göteborg",
-      "organ": "ks",
-      "initiativ_parti": "M",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§684",
-          "datum": "2026-10-28",
-          "nr": "684",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "024c1261beb13593",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "delad",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 2,
-        "alternativt_yrkande": true,
-        "antal_reservationer": 1,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-00515",
-      "rubrik": "Motion av Axel Josefson (M), Hakan Önal (M) och Sofie Gyllenwaldt (M) om stärkt uppföljning och ansvar för elever inom introduktionsprogram (IM)",
-      "organ": "ks",
-      "initiativ_parti": "M",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§685",
-          "datum": "2026-10-28",
-          "nr": "685",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "6782a66acfe463b6",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "enig",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 1,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
       "ärendeNr": "SLK-2026-00770",
       "rubrik": "Remiss från Justitiedepartementet - Delbetänkandet Tillträdesförbud (SOU 2026:48)",
       "organ": "ks",
@@ -2139,57 +3447,6 @@
       "utfall": null,
       "analyserbar": false,
       "skäl": "utan_beslutskaraktär"
-    },
-    {
-      "ärendeNr": "SLK-2026-01013",
-      "rubrik": "Stadsrevisionen - Rapportsammandrag Arbetet med att organisera och förbereda Göteborgs Stads resursfunktioner",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-28-§709",
-          "datum": "2026-10-28",
-          "nr": "709",
-          "beslut": "beslut"
-        }
-      ],
-      "källa_hash": "c7694e5c9c2a480c",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "beslut",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-28",
-        "handläggningsdagar": 0,
-        "bordlagd_antal": 0,
-        "enighet": "enig",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 0,
-        "alternativt_yrkande": false,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
     },
     {
       "ärendeNr": "SLK-2026-00876",
@@ -2363,6 +3620,144 @@
       }
     },
     {
+      "ärendeNr": "SLK-2026-00291",
+      "rubrik": "Motion av Kristina Bergman Alme (L) om att utreda införande av preventiv parterapi",
+      "organ": "kf",
+      "initiativ_parti": "L",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-14-§639",
+          "datum": "2026-10-14",
+          "nr": "639",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-10-28-§699",
+          "datum": "2026-10-28",
+          "nr": "699",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§427",
+          "datum": "2026-11-26",
+          "nr": "427",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§463",
+          "datum": "2026-12-10",
+          "nr": "463",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "2142a4080533c64f",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-10-28",
+        "första_behandling": "2026-10-14",
+        "handläggningsdagar": 14,
+        "bordlagd_antal": 3,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00427",
+      "rubrik": "Motion av Mariette Höij (D), Jessica Blixt (D) och Martin Wannholt (D) om att införa provanställning inom förskola, skola, vård och omsorg",
+      "organ": "kf",
+      "initiativ_parti": "D",
+      "paragrafer": [
+        {
+          "id": "ks-2026-10-14-§640",
+          "datum": "2026-10-14",
+          "nr": "640",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-10-28-§700",
+          "datum": "2026-10-28",
+          "nr": "700",
+          "beslut": "avslag"
+        },
+        {
+          "id": "kf-2026-11-26-§428",
+          "datum": "2026-11-26",
+          "nr": "428",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§464",
+          "datum": "2026-12-10",
+          "nr": "464",
+          "beslut": "bordläggning"
+        }
+      ],
+      "källa_hash": "437bd79a658eada3",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "avslag",
+        "beslutsdatum": "2026-10-28",
+        "första_behandling": "2026-10-14",
+        "handläggningsdagar": 14,
+        "bordlagd_antal": 3,
+        "enighet": "okänd",
+        "votering": null,
+        "marginal": null,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
       "ärendeNr": "SLK-2026-00480",
       "rubrik": "Kriterier för riskacceptans i Göteborgs Stads cybersäkerhetsarbete",
       "organ": "ks",
@@ -2471,120 +3866,6 @@
       }
     },
     {
-      "ärendeNr": "SLK-2026-00291",
-      "rubrik": "Motion av Kristina Bergman Alme (L) om att utreda införande av preventiv parterapi",
-      "organ": "ks",
-      "initiativ_parti": "L",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-14-§639",
-          "datum": "2026-10-14",
-          "nr": "639",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-10-28-§699",
-          "datum": "2026-10-28",
-          "nr": "699",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "f03c42cfb74b06d7",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-14",
-        "handläggningsdagar": 14,
-        "bordlagd_antal": 1,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 2,
-        "alternativt_yrkande": true,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
-      "ärendeNr": "SLK-2026-00427",
-      "rubrik": "Motion av Mariette Höij (D), Jessica Blixt (D) och Martin Wannholt (D) om att införa provanställning inom förskola, skola, vård och omsorg",
-      "organ": "ks",
-      "initiativ_parti": "D",
-      "paragrafer": [
-        {
-          "id": "ks-2026-10-14-§640",
-          "datum": "2026-10-14",
-          "nr": "640",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-10-28-§700",
-          "datum": "2026-10-28",
-          "nr": "700",
-          "beslut": "avslag"
-        }
-      ],
-      "källa_hash": "f6aff444d7a9e248",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": true,
-      "prognos_kandidat": {
-        "värd": false,
-        "skäl": "handling ej hämtad"
-      },
-      "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-28",
-        "första_behandling": "2026-10-14",
-        "handläggningsdagar": 14,
-        "bordlagd_antal": 1,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 2,
-        "alternativt_yrkande": true,
-        "antal_reservationer": 0,
-        "antal_jäv": 0
-      },
-      "underlag": {
-        "har_handling": false,
-        "nämner_utredning": null,
-        "nämner_konsekvensanalys": null,
-        "nämner_barnperspektiv": null,
-        "nämner_jämställdhetsanalys": null,
-        "nämner_riskanalys": null,
-        "nämner_remiss": null
-      },
-      "ekonomi": {
-        "belopp_mnkr": [],
-        "finansiering_osäker": false,
-        "finansiering_påstådd": false,
-        "citat": null
-      }
-    },
-    {
       "ärendeNr": "SLK-2026-00669",
       "rubrik": "Remiss från Klimat- och näringslivsdepartementet Strålsäkerhetsmyndighetens redovisning av regeringsuppdrag avseende metoder för utdelning av jodtabletter till allmänheten",
       "organ": "ks",
@@ -2670,9 +3951,21 @@
           "datum": "2026-11-25",
           "nr": "759",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-09-§793",
+          "datum": "2026-12-09",
+          "nr": "793",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§819",
+          "datum": "2026-12-16",
+          "nr": "819",
+          "beslut": "bordläggning"
         }
       ],
-      "källa_hash": "ab5e166ee1335b11",
+      "källa_hash": "fff229764a9f6fa4",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -3318,9 +4611,21 @@
           "datum": "2026-10-29",
           "nr": "390",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§420",
+          "datum": "2026-11-26",
+          "nr": "420",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§455",
+          "datum": "2026-12-10",
+          "nr": "455",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "ffa2a7c71102a0a1",
+      "källa_hash": "198ac784816c0feb",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -3329,14 +4634,17 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-14",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
         "första_behandling": "2026-09-30",
-        "handläggningsdagar": 14,
-        "bordlagd_antal": 2,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
+        "handläggningsdagar": 71,
+        "bordlagd_antal": 3,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 38
+        },
+        "marginal": 5,
         "antal_yrkanden": 2,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
@@ -3381,9 +4689,21 @@
           "datum": "2026-10-29",
           "nr": "391",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§421",
+          "datum": "2026-11-26",
+          "nr": "421",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§456",
+          "datum": "2026-12-10",
+          "nr": "456",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "1e1ca427fa2f326e",
+      "källa_hash": "25f67c9ff75d44e9",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -3392,18 +4712,18 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-14",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
         "första_behandling": "2026-09-30",
-        "handläggningsdagar": 14,
-        "bordlagd_antal": 2,
+        "handläggningsdagar": 71,
+        "bordlagd_antal": 3,
         "enighet": "okänd",
         "votering": null,
         "marginal": null,
-        "antal_yrkanden": 4,
+        "antal_yrkanden": 3,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
-        "antal_jäv": 0
+        "antal_jäv": 1
       },
       "underlag": {
         "har_handling": false,
@@ -3424,7 +4744,7 @@
     {
       "ärendeNr": "SLK-2026-00727",
       "rubrik": "Redovisning av uppdrag om att utvärdera ersättningsmodellen för LOV daglig verksamhet och föreslå en ny modell för utbetalning av habiliteringsersättning",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -3444,9 +4764,15 @@
           "datum": "2026-10-28",
           "nr": "691",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-11-26-§410",
+          "datum": "2026-11-26",
+          "nr": "410",
+          "beslut": "avslag"
         }
       ],
-      "källa_hash": "2e3b8c43e837961a",
+      "källa_hash": "49164b7f5f91664f",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -3455,15 +4781,18 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "tillstyrkan_kf",
-        "beslutsdatum": "2026-10-28",
+        "beslut": "avslag",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-09-30",
-        "handläggningsdagar": 28,
+        "handläggningsdagar": 57,
         "bordlagd_antal": 2,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 2,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 34
+        },
+        "marginal": 9,
+        "antal_yrkanden": 3,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
         "antal_jäv": 0
@@ -4145,9 +5474,15 @@
           "datum": "2026-10-29",
           "nr": "383",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§412",
+          "datum": "2026-11-26",
+          "nr": "412",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "d4af0e59e8bce18f",
+      "källa_hash": "06517811f2b5b699",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -4157,14 +5492,14 @@
       },
       "process": {
         "beslut": "bifall",
-        "beslutsdatum": "2026-09-30",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-09-16",
-        "handläggningsdagar": 14,
+        "handläggningsdagar": 71,
         "bordlagd_antal": 2,
         "enighet": "okänd",
         "votering": null,
         "marginal": null,
-        "antal_yrkanden": 3,
+        "antal_yrkanden": 2,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
         "antal_jäv": 0
@@ -4208,9 +5543,15 @@
           "datum": "2026-10-29",
           "nr": "384",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§413",
+          "datum": "2026-11-26",
+          "nr": "413",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "050412cf7b77ebe7",
+      "källa_hash": "1cb78bdd81727477",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -4219,14 +5560,17 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-09-30",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-09-16",
-        "handläggningsdagar": 14,
+        "handläggningsdagar": 71,
         "bordlagd_antal": 2,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 38
+        },
+        "marginal": 5,
         "antal_yrkanden": 2,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
@@ -4271,9 +5615,15 @@
           "datum": "2026-10-29",
           "nr": "385",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§414",
+          "datum": "2026-11-26",
+          "nr": "414",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "d62df8723a495009",
+      "källa_hash": "7440b1cc3a1d571f",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -4282,10 +5632,10 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-09-30",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-09-16",
-        "handläggningsdagar": 14,
+        "handläggningsdagar": 71,
         "bordlagd_antal": 2,
         "enighet": "okänd",
         "votering": null,
@@ -4340,9 +5690,21 @@
           "datum": "2026-10-29",
           "nr": "389",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§419",
+          "datum": "2026-11-26",
+          "nr": "419",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§454",
+          "datum": "2026-12-10",
+          "nr": "454",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "204adc0c3d3d2104",
+      "källa_hash": "408a772507eecbfc",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -4351,16 +5713,19 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-10-14",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-12-10",
         "första_behandling": "2026-09-16",
-        "handläggningsdagar": 28,
-        "bordlagd_antal": 3,
-        "enighet": "enig",
-        "votering": null,
-        "marginal": null,
-        "antal_yrkanden": 1,
-        "alternativt_yrkande": false,
+        "handläggningsdagar": 85,
+        "bordlagd_antal": 4,
+        "enighet": "delad",
+        "votering": {
+          "ja": 42,
+          "nej": 37
+        },
+        "marginal": 5,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
         "antal_reservationer": 0,
         "antal_jäv": 0
       },
@@ -5068,9 +6433,21 @@
           "datum": "2026-09-03",
           "nr": "271",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§441",
+          "datum": "2026-12-10",
+          "nr": "441",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§446",
+          "datum": "2026-12-10",
+          "nr": "446",
+          "beslut": null
         }
       ],
-      "källa_hash": "b990217cb5ea8247",
+      "källa_hash": "5a00fae8f9f79f20",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -6502,9 +7879,15 @@
           "datum": "2026-10-29",
           "nr": "386",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§415",
+          "datum": "2026-11-26",
+          "nr": "415",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "990de17049312a27",
+      "källa_hash": "99d47e9e89f056cb",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -6514,13 +7897,16 @@
       },
       "process": {
         "beslut": "bifall",
-        "beslutsdatum": "2026-09-30",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-06-17",
-        "handläggningsdagar": 105,
+        "handläggningsdagar": 162,
         "bordlagd_antal": 4,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 38
+        },
+        "marginal": 5,
         "antal_yrkanden": 2,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
@@ -6577,9 +7963,15 @@
           "datum": "2026-10-29",
           "nr": "387",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§416",
+          "datum": "2026-11-26",
+          "nr": "416",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "ef2abb1021ca87b8",
+      "källa_hash": "38f4061868b300e9",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -6589,15 +7981,111 @@
       },
       "process": {
         "beslut": "bifall",
-        "beslutsdatum": "2026-09-30",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-06-17",
-        "handläggningsdagar": 105,
+        "handläggningsdagar": 162,
         "bordlagd_antal": 4,
-        "enighet": "okänd",
+        "enighet": "delad",
+        "votering": {
+          "ja": 47,
+          "nej": 34
+        },
+        "marginal": 13,
+        "antal_yrkanden": 2,
+        "alternativt_yrkande": true,
+        "antal_reservationer": 0,
+        "antal_jäv": 0
+      },
+      "underlag": {
+        "har_handling": false,
+        "nämner_utredning": null,
+        "nämner_konsekvensanalys": null,
+        "nämner_barnperspektiv": null,
+        "nämner_jämställdhetsanalys": null,
+        "nämner_riskanalys": null,
+        "nämner_remiss": null
+      },
+      "ekonomi": {
+        "belopp_mnkr": [],
+        "finansiering_osäker": false,
+        "finansiering_påstådd": false,
+        "citat": null
+      }
+    },
+    {
+      "ärendeNr": "SLK-2026-00331",
+      "rubrik": "Revidering av Göteborgs Stads regler för arvoden och ersättningar",
+      "organ": "kf",
+      "initiativ_parti": null,
+      "paragrafer": [
+        {
+          "id": "ks-2026-06-17-§452",
+          "datum": "2026-06-17",
+          "nr": "452",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-08-19-§511",
+          "datum": "2026-08-19",
+          "nr": "511",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-09-30-§599",
+          "datum": "2026-09-30",
+          "nr": "599",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-10-14-§648",
+          "datum": "2026-10-14",
+          "nr": "648",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-10-28-§692",
+          "datum": "2026-10-28",
+          "nr": "692",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-11-11-§727",
+          "datum": "2026-11-11",
+          "nr": "727",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-09-§783",
+          "datum": "2026-12-09",
+          "nr": "783",
+          "beslut": "beslut"
+        },
+        {
+          "id": "kf-2026-12-10-§437",
+          "datum": "2026-12-10",
+          "nr": "437",
+          "beslut": null
+        }
+      ],
+      "källa_hash": "28e70f480cd94dc4",
+      "prognos": null,
+      "utfall": null,
+      "analyserbar": true,
+      "prognos_kandidat": {
+        "värd": false,
+        "skäl": "handling ej hämtad"
+      },
+      "process": {
+        "beslut": "beslut",
+        "beslutsdatum": "2026-12-09",
+        "första_behandling": "2026-06-17",
+        "handläggningsdagar": 175,
+        "bordlagd_antal": 6,
+        "enighet": "enig",
         "votering": null,
         "marginal": null,
-        "antal_yrkanden": 3,
-        "alternativt_yrkande": true,
+        "antal_yrkanden": 0,
+        "alternativt_yrkande": false,
         "antal_reservationer": 0,
         "antal_jäv": 0
       },
@@ -6667,55 +8155,6 @@
         "finansiering_påstådd": false,
         "citat": null
       }
-    },
-    {
-      "ärendeNr": "SLK-2026-00331",
-      "rubrik": "Revidering av Göteborgs Stads regler för arvoden och ersättningar",
-      "organ": "ks",
-      "initiativ_parti": null,
-      "paragrafer": [
-        {
-          "id": "ks-2026-06-17-§452",
-          "datum": "2026-06-17",
-          "nr": "452",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-08-19-§511",
-          "datum": "2026-08-19",
-          "nr": "511",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-09-30-§599",
-          "datum": "2026-09-30",
-          "nr": "599",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-10-14-§648",
-          "datum": "2026-10-14",
-          "nr": "648",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-10-28-§692",
-          "datum": "2026-10-28",
-          "nr": "692",
-          "beslut": "bordläggning"
-        },
-        {
-          "id": "ks-2026-11-11-§727",
-          "datum": "2026-11-11",
-          "nr": "727",
-          "beslut": "bordläggning"
-        }
-      ],
-      "källa_hash": "c41df76daa989108",
-      "prognos": null,
-      "utfall": null,
-      "analyserbar": false,
-      "skäl": "ej_avgjord"
     },
     {
       "ärendeNr": "SLK-2026-00492",
@@ -7454,9 +8893,15 @@
           "datum": "2026-11-11",
           "nr": "742",
           "beslut": null
+        },
+        {
+          "id": "ks-2026-12-16-§834",
+          "datum": "2026-12-16",
+          "nr": "834",
+          "beslut": null
         }
       ],
-      "källa_hash": "2c99928f897fa1ce",
+      "källa_hash": "f9933da32ca3b59e",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -7485,9 +8930,15 @@
           "datum": "2026-10-08",
           "nr": "344",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§468",
+          "datum": "2026-12-10",
+          "nr": "468",
+          "beslut": null
         }
       ],
-      "källa_hash": "626f90fd0da600a5",
+      "källa_hash": "a83d0d3265bb2d73",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -9585,9 +11036,15 @@
           "datum": "2026-10-29",
           "nr": "388",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§417",
+          "datum": "2026-11-26",
+          "nr": "417",
+          "beslut": "bifall"
         }
       ],
-      "källa_hash": "066e719963a2df2a",
+      "källa_hash": "22b2522d331d277e",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -9596,14 +11053,17 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "avslag",
-        "beslutsdatum": "2026-09-30",
+        "beslut": "bifall",
+        "beslutsdatum": "2026-11-26",
         "första_behandling": "2026-05-06",
-        "handläggningsdagar": 147,
+        "handläggningsdagar": 204,
         "bordlagd_antal": 6,
-        "enighet": "okänd",
-        "votering": null,
-        "marginal": null,
+        "enighet": "delad",
+        "votering": {
+          "ja": 43,
+          "nej": 34
+        },
+        "marginal": 9,
         "antal_yrkanden": 3,
         "alternativt_yrkande": true,
         "antal_reservationer": 0,
@@ -9642,9 +11102,15 @@
           "datum": "2026-05-20",
           "nr": "384",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§809",
+          "datum": "2026-12-16",
+          "nr": "809",
+          "beslut": "bordläggning"
         }
       ],
-      "källa_hash": "05231861ab2ccb22",
+      "källa_hash": "98731abae3eda729",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -10044,9 +11510,15 @@
           "datum": "2026-11-25",
           "nr": "776",
           "beslut": null
+        },
+        {
+          "id": "ks-2026-12-16-§833",
+          "datum": "2026-12-16",
+          "nr": "833",
+          "beslut": null
         }
       ],
-      "källa_hash": "73d9ba1298d9d186",
+      "källa_hash": "7616efaee8126093",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -10113,9 +11585,21 @@
           "datum": "2026-10-29",
           "nr": "358",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§434",
+          "datum": "2026-12-10",
+          "nr": "434",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§435",
+          "datum": "2026-12-10",
+          "nr": "435",
+          "beslut": null
         }
       ],
-      "källa_hash": "92bed517418e52f2",
+      "källa_hash": "85e4dd67dfdab858",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -12360,9 +13844,15 @@
           "datum": "2026-06-17",
           "nr": "489",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§805",
+          "datum": "2026-12-09",
+          "nr": "805",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "ac8ccbdde150ef13",
+      "källa_hash": "b53c5b96d38cf683",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -12372,9 +13862,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-06-17",
+        "beslutsdatum": "2026-12-09",
         "första_behandling": "2026-04-01",
-        "handläggningsdagar": 77,
+        "handläggningsdagar": 252,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -13660,9 +15150,21 @@
           "datum": "2026-10-28",
           "nr": "708",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§803",
+          "datum": "2026-12-09",
+          "nr": "803",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§830",
+          "datum": "2026-12-16",
+          "nr": "830",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "5c0908710b3b86bd",
+      "källa_hash": "d4b023f3490155d4",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -13672,9 +15174,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-10-28",
+        "beslutsdatum": "2026-12-16",
         "första_behandling": "2026-03-18",
-        "handläggningsdagar": 224,
+        "handläggningsdagar": 273,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -14394,9 +15896,15 @@
           "datum": "2026-11-25",
           "nr": "772",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§804",
+          "datum": "2026-12-09",
+          "nr": "804",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "a61e10b8d1b2fe4f",
+      "källa_hash": "b2b7ad99773373b0",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -14406,9 +15914,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-11-25",
+        "beslutsdatum": "2026-12-09",
         "första_behandling": "2026-03-04",
-        "handläggningsdagar": 266,
+        "handläggningsdagar": 280,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -14457,9 +15965,15 @@
           "datum": "2026-10-29",
           "nr": "345",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§431",
+          "datum": "2026-12-10",
+          "nr": "431",
+          "beslut": null
         }
       ],
-      "källa_hash": "19cbbef1d968d1b2",
+      "källa_hash": "a5eb9dfd6f676c15",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -14518,9 +16032,21 @@
           "datum": "2026-10-29",
           "nr": "382",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§418",
+          "datum": "2026-11-26",
+          "nr": "418",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-12-10-§461",
+          "datum": "2026-12-10",
+          "nr": "461",
+          "beslut": "bordläggning"
         }
       ],
-      "källa_hash": "19bdbec9c46e3a59",
+      "källa_hash": "ce56fbba221f1a96",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -16233,9 +17759,21 @@
           "datum": "2026-11-25",
           "nr": "770",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§801",
+          "datum": "2026-12-09",
+          "nr": "801",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§829",
+          "datum": "2026-12-16",
+          "nr": "829",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "4baa47515410a0ef",
+      "källa_hash": "45b5fa2e7ca5bc49",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -16245,9 +17783,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-11-25",
+        "beslutsdatum": "2026-12-16",
         "första_behandling": "2026-02-18",
-        "handläggningsdagar": 280,
+        "handläggningsdagar": 301,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -16377,9 +17915,15 @@
           "datum": "2026-11-25",
           "nr": "774",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§831",
+          "datum": "2026-12-16",
+          "nr": "831",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "9b47db744e35f718",
+      "källa_hash": "fe19c84eb173d59c",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -16389,9 +17933,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-11-25",
+        "beslutsdatum": "2026-12-16",
         "första_behandling": "2026-02-18",
-        "handläggningsdagar": 280,
+        "handläggningsdagar": 301,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -16542,9 +18086,21 @@
           "datum": "2026-11-11",
           "nr": "737",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§787",
+          "datum": "2026-12-09",
+          "nr": "787",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§814",
+          "datum": "2026-12-16",
+          "nr": "814",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "03b34103dd79c103",
+      "källa_hash": "760aeef172aad492",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -16554,9 +18110,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-11-11",
+        "beslutsdatum": "2026-12-16",
         "första_behandling": "2026-02-04",
-        "handläggningsdagar": 280,
+        "handläggningsdagar": 315,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -16647,9 +18203,27 @@
           "datum": "2026-11-12",
           "nr": "393",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-11-26-§396",
+          "datum": "2026-11-26",
+          "nr": "396",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§432",
+          "datum": "2026-12-10",
+          "nr": "432",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§436",
+          "datum": "2026-12-10",
+          "nr": "436",
+          "beslut": null
         }
       ],
-      "källa_hash": "05faeb6e084233cd",
+      "källa_hash": "80e799841f40c622",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -16714,9 +18288,21 @@
           "datum": "2026-10-29",
           "nr": "353",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-11-26-§397",
+          "datum": "2026-11-26",
+          "nr": "397",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§433",
+          "datum": "2026-12-10",
+          "nr": "433",
+          "beslut": null
         }
       ],
-      "källa_hash": "5aa818303902cfbc",
+      "källa_hash": "f4785ee3b6b3b0a2",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -16794,9 +18380,21 @@
           "datum": "2026-10-08",
           "nr": "319",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-11-26-§401",
+          "datum": "2026-11-26",
+          "nr": "401",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§439",
+          "datum": "2026-12-10",
+          "nr": "439",
+          "beslut": null
         }
       ],
-      "källa_hash": "9fa24dffd2b6eef9",
+      "källa_hash": "be1b7c281e32e164",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -16805,7 +18403,7 @@
     {
       "ärendeNr": "SLK-2026-00005",
       "rubrik": "Val av ledamot i förbundsfullmäktige i Göteborgsregionens kommunalförbund i stället för Mats Arnsmar (S)",
-      "organ": "kf",
+      "organ": "ks",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -16825,9 +18423,27 @@
           "datum": "2026-10-29",
           "nr": "359",
           "beslut": "bordläggning"
+        },
+        {
+          "id": "kf-2026-11-26-§400",
+          "datum": "2026-11-26",
+          "nr": "400",
+          "beslut": null
+        },
+        {
+          "id": "ks-2026-12-09-§784",
+          "datum": "2026-12-09",
+          "nr": "784",
+          "beslut": "bordläggning"
+        },
+        {
+          "id": "ks-2026-12-16-§822",
+          "datum": "2026-12-16",
+          "nr": "822",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "06fffebd12b65506",
+      "källa_hash": "e2298fa835ef9383",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -16942,9 +18558,21 @@
           "datum": "2026-10-29",
           "nr": "392",
           "beslut": null
+        },
+        {
+          "id": "kf-2026-11-26-§430",
+          "datum": "2026-11-26",
+          "nr": "430",
+          "beslut": null
+        },
+        {
+          "id": "kf-2026-12-10-§467",
+          "datum": "2026-12-10",
+          "nr": "467",
+          "beslut": null
         }
       ],
-      "källa_hash": "5dcdac925be0bfe6",
+      "källa_hash": "8b24adb00dd507b3",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -17803,9 +19431,21 @@
           "datum": "2026-11-25",
           "nr": "767",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§799",
+          "datum": "2026-12-09",
+          "nr": "799",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§828",
+          "datum": "2026-12-16",
+          "nr": "828",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "7bf3c1ce581cb7bf",
+      "källa_hash": "2ee638de5bcae22d",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -17906,9 +19546,15 @@
           "datum": "2026-11-25",
           "nr": "768",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§800",
+          "datum": "2026-12-09",
+          "nr": "800",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "f3ad3bd36b31ed00",
+      "källa_hash": "6121ab4829f6f084",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -18520,9 +20166,21 @@
           "datum": "2026-11-25",
           "nr": "743",
           "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-09-§777",
+          "datum": "2026-12-09",
+          "nr": "777",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§806",
+          "datum": "2026-12-16",
+          "nr": "806",
+          "beslut": "beslut"
         }
       ],
-      "källa_hash": "324dd44ced34ae72",
+      "källa_hash": "b9a7ebf52a42e29f",
       "prognos": null,
       "utfall": null,
       "analyserbar": false,
@@ -19024,9 +20682,21 @@
           "datum": "2026-11-25",
           "nr": "766",
           "beslut": null
+        },
+        {
+          "id": "ks-2026-12-09-§798",
+          "datum": "2026-12-09",
+          "nr": "798",
+          "beslut": "beslut"
+        },
+        {
+          "id": "ks-2026-12-16-§827",
+          "datum": "2026-12-16",
+          "nr": "827",
+          "beslut": null
         }
       ],
-      "källa_hash": "a7bd11b577dfc481",
+      "källa_hash": "cea34938a59ecea2",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -19036,9 +20706,9 @@
       },
       "process": {
         "beslut": "beslut",
-        "beslutsdatum": "2026-11-11",
+        "beslutsdatum": "2026-12-09",
         "första_behandling": "2026-01-14",
-        "handläggningsdagar": 301,
+        "handläggningsdagar": 329,
         "bordlagd_antal": 0,
         "enighet": "enig",
         "votering": null,
@@ -36665,9 +38335,15 @@
           "datum": "2026-05-20",
           "nr": "380",
           "beslut": "bifall"
+        },
+        {
+          "id": "ks-2026-12-09-§779",
+          "datum": "2026-12-09",
+          "nr": "779",
+          "beslut": "avslag"
         }
       ],
-      "källa_hash": "1daf90043199ee6d",
+      "källa_hash": "d302ab70503f055d",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -36676,16 +38352,16 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "bifall",
-        "beslutsdatum": "2026-05-20",
+        "beslut": "avslag",
+        "beslutsdatum": "2026-12-09",
         "första_behandling": "2025-03-26",
-        "handläggningsdagar": 420,
+        "handläggningsdagar": 623,
         "bordlagd_antal": 13,
-        "enighet": "okänd",
+        "enighet": "enig",
         "votering": null,
         "marginal": null,
-        "antal_yrkanden": 2,
-        "alternativt_yrkande": true,
+        "antal_yrkanden": 1,
+        "alternativt_yrkande": false,
         "antal_reservationer": 0,
         "antal_jäv": 0
       },
@@ -51728,7 +53404,7 @@
     {
       "ärendeNr": "SLK-2024-00702",
       "rubrik": "Hemställan från exploateringsnämnden om en planeringsinriktning Fiskebäcks hamn, muddring och utbyggnad av kajer",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -51784,9 +53460,15 @@
           "datum": "2026-11-25",
           "nr": "758",
           "beslut": "bifall"
+        },
+        {
+          "id": "kf-2026-12-10-§448",
+          "datum": "2026-12-10",
+          "nr": "448",
+          "beslut": "avslag"
         }
       ],
-      "källa_hash": "dad9cc531c08f570",
+      "källa_hash": "74cffaefef3cd2a0",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
@@ -51795,25 +53477,20 @@
         "skäl": "handling ej hämtad"
       },
       "process": {
-        "beslut": "bifall",
-        "beslutsdatum": "2026-11-25",
+        "beslut": "avslag",
+        "beslutsdatum": "2026-12-10",
         "första_behandling": "2024-10-09",
-        "handläggningsdagar": 777,
+        "handläggningsdagar": 792,
         "bordlagd_antal": 7,
         "enighet": "delad",
         "votering": {
-          "ja": 7,
-          "nej": 6,
-          "avstår": 0,
-          "proposition": "Ja för ärendets avgörande idag. Nej för ärendets återremiss",
-          "jaBetyder": "avgörande idag",
-          "nejBetyder": "återremiss",
-          "verified": true
+          "ja": 43,
+          "nej": 34
         },
-        "marginal": 1,
-        "antal_yrkanden": 2,
+        "marginal": 9,
+        "antal_yrkanden": 3,
         "alternativt_yrkande": true,
-        "antal_reservationer": 1,
+        "antal_reservationer": 0,
         "antal_jäv": 0
       },
       "underlag": {
@@ -52418,7 +54095,7 @@
     {
       "ärendeNr": "SLK-2023-00320",
       "rubrik": "Lokala ordningsföreskrifter för Göteborgs Stad",
-      "organ": "ks",
+      "organ": "kf",
       "initiativ_parti": null,
       "paragrafer": [
         {
@@ -52468,9 +54145,15 @@
           "datum": "2026-11-25",
           "nr": "749",
           "beslut": "tillstyrkan_kf"
+        },
+        {
+          "id": "kf-2026-12-10-§451",
+          "datum": "2026-12-10",
+          "nr": "451",
+          "beslut": null
         }
       ],
-      "källa_hash": "218c05fa345d7257",
+      "källa_hash": "3517e94877961917",
       "prognos": null,
       "utfall": null,
       "analyserbar": true,
