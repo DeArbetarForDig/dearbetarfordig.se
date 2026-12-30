@@ -1,0 +1,1055 @@
+{
+  "nodes": [
+    {
+      "id": "möte-ks-2026-12-09",
+      "typ": "möte",
+      "label": "KS Sammanträde 2026-12-09",
+      "data": {
+        "datum": "2026-12-09",
+        "organisation": "Kommunstyrelsen",
+        "närvarande": [
+          {
+            "namn": "Jonas Attenius",
+            "parti": "S",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Axel Josefson",
+            "parti": "M",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Marie Brynolfsson",
+            "parti": "V",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Hampus Magnusson",
+            "parti": "M",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Viktoria Tryggvadottir Rolka",
+            "parti": "S",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Blerta Hoti Singh",
+            "parti": "S",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Martin Wannholt",
+            "parti": "D",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Jörgen Fogelklou",
+            "parti": "SD",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Jenny Broman",
+            "parti": "V",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Axel Darvik",
+            "parti": "L",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Marina Johansson",
+            "parti": "S",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Karin Pleijel",
+            "parti": "MP",
+            "roll": "Ledamot"
+          },
+          {
+            "namn": "Johannes Hulter",
+            "parti": "S",
+            "roll": "Tjänstgörande ersättare"
+          },
+          {
+            "namn": "Nina Miskovsky",
+            "parti": "M",
+            "roll": "Tjänstgörande ersättare"
+          },
+          {
+            "namn": "Grith Fjeldmose",
+            "parti": "V",
+            "roll": "Tjänstgörande ersättare"
+          },
+          {
+            "namn": "Anneli Rhedin",
+            "parti": "M",
+            "roll": "Övriga ersättare"
+          },
+          {
+            "namn": "Emmyly Bönfors",
+            "parti": "C",
+            "roll": "Övriga ersättare"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§777",
+      "typ": "paragraf",
+      "label": "§ 777 Anmälan av jäv vid sammanträdet",
+      "data": {
+        "paragrafNr": "777",
+        "ärendeNr": "SLK-2026-00017",
+        "rubrik": "Anmälan av jäv vid sammanträdet",
+        "fulltext": "§ 777 Ärendenummer SLK-2026-00017\nAnmälan av jäv vid sammanträdet\nBeslut\nAxel Josefson (M), Hampus Magnusson (M), Martin Wannholt (D),\nJörgen Fogelklou (SD), Axel Darvik (L), Nina Miskovsky (M), Anneli Rhedin (M) och\nEmmyly Bönfors (C) anmäler jäv under paragraf 783: Revidering av Göteborgs Stads\nregler för arvoden och ersättningar.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§778",
+      "typ": "paragraf",
+      "label": "§ 778 Hemställan från Gryaab AB om Bollebygds kommuns utträde",
+      "data": {
+        "paragrafNr": "778",
+        "ärendeNr": "SLK-2026-01063",
+        "rubrik": "Hemställan från Gryaab AB om Bollebygds kommuns utträde",
+        "fulltext": "§ 778 Ärendenummer SLK-2026-01063\nHemställan från Gryaab AB om Bollebygds kommuns utträde\nBeslut\nKommunstyrelsen tillstyrker stadsledningskontorets förslag och föreslår att\nkommunfullmäktige beslutar:\n1. Gryaab AB:s förslag till hanteringsordning för Bollebygds kommuns utträde som\naktieägare i bolaget med tillhörande aktieöverlåtelseavtal, i enlighet med bilaga 2 till\nstadsledningskontorets tjänsteutlåtande, godkänns.\n2. Gryaab AB:s förslag till aktieägaravtal, bolagsordning och ägardirektiv med\njusteringar, i enlighet med bilagor 3–5 till Göteborgs Stadshus AB:s tjänsteutlåtande,\nfastställs.\n3. Under förutsättning att övriga ägarkommuner i Gryaab AB fattar motsvarande beslut\nsom framgår av beslutspunkterna ovan får Gryaab AB i uppdrag att säkerställa\ngenomförandet av aktieöverlåtelseprocessen.\n\nHandling\nStadsledningskontorets tjänsteutlåtande den 16 november 2026.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 227",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "tillstyrkan_kf",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "org-gryaab-ab",
+      "typ": "organisation",
+      "label": "Gryaab AB",
+      "data": {}
+    },
+    {
+      "id": "org-göteborgs-stadshus-ab",
+      "typ": "organisation",
+      "label": "Göteborgs Stadshus AB",
+      "data": {}
+    },
+    {
+      "id": "ks-2026-12-09-§779",
+      "typ": "paragraf",
+      "label": "§ 779 Hemställan från stadsfastighetsnämnden att utreda nämndens reglemente om att tillhandahålla lokaler till välfärdsverksamheter som drivs av andra aktörer",
+      "data": {
+        "paragrafNr": "779",
+        "ärendeNr": "SLK-2024-01208",
+        "rubrik": "Hemställan från stadsfastighetsnämnden att utreda nämndens reglemente om att tillhandahålla lokaler till välfärdsverksamheter som drivs av andra aktörer",
+        "fulltext": "§ 779 Ärendenummer SLK-2024-01208\nHemställan från stadsfastighetsnämnden att utreda\nnämndens reglemente om att tillhandahålla lokaler till\nvälfärdsverksamheter som drivs av andra aktörer\nBeslut\nKommunstyrelsen tillstyrker yrkande från S, V och MP den 4 december 2026 och föreslår\natt kommunfullmäktige beslutar:\nHemställan från stadsfastighetsnämnden att utreda nämndens reglemente om att\ntillhandahålla lokaler till välfärdsverksamheter som drivs av andra aktörer avslås.\n\nTidigare behandling\nÅterremitterat den 8 oktober 2025, § 767.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 25 februari 2025, reviderat\nden 27 februari 2026 och den 5 november 2026.\nYrkande från S, V och MP den 4 december 2026.\nYrkande från M, D, L, KD och SD den 2 december 2026.\n\nYrkanden\nOrdföranden Jonas Attenius (S) yrkar bifall till yrkande från S, V och MP\nden 4 december 2026.\nHampus Magnusson (M) yrkar bifall till yrkande från M, D, L, KD och SD\nden 2 december 2026.\n\nPropositionsordning\nOrdföranden ställer propositioner på yrkandena och finner att det egna yrkandet bifallits.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 228",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "avslag",
+        "yrkanden": [
+          {
+            "namn": "Hampus Magnusson",
+            "parti": "M",
+            "typ": "yrkande från M, D, L, KD och SD"
+          }
+        ],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "org-stadsfastighetsnämnden",
+      "typ": "organisation",
+      "label": "stadsfastighetsnämnden",
+      "data": {}
+    },
+    {
+      "id": "org-stadsfastighetsnämnden-att-utreda-nämnden",
+      "typ": "organisation",
+      "label": "stadsfastighetsnämnden att utreda nämnden",
+      "data": {}
+    },
+    {
+      "id": "ks-2026-12-09-§780",
+      "typ": "paragraf",
+      "label": "§ 780 Bemyndigande till exploateringsnämnden att förvärva fastigheten Annedal 20:2",
+      "data": {
+        "paragrafNr": "780",
+        "ärendeNr": "SLK-2026-01064",
+        "rubrik": "Bemyndigande till exploateringsnämnden att förvärva fastigheten Annedal 20:2",
+        "fulltext": "§ 780 Ärendenummer SLK-2026-01064\nBemyndigande till exploateringsnämnden att förvärva\nfastigheten Annedal 20:2\nBeslut\nPå förslag av Hampus Magnusson (M):\nÄrendet bordläggs till sammanträdet den 16 december 2026.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 11 november 2026.\nYrkande från L den 4 december 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "org-exploateringsnämnden",
+      "typ": "organisation",
+      "label": "exploateringsnämnden",
+      "data": {}
+    },
+    {
+      "id": "ks-2026-12-09-§781",
+      "typ": "paragraf",
+      "label": "§ 781 Inriktningsbeslut avseende investering i Otterhällans befolkningsskyddsrum",
+      "data": {
+        "paragrafNr": "781",
+        "ärendeNr": "SLK-2026-00998",
+        "rubrik": "Inriktningsbeslut avseende investering i Otterhällans befolkningsskyddsrum",
+        "fulltext": "§ 781 Ärendenummer SLK-2026-00998\nInriktningsbeslut avseende investering i Otterhällans\nbefolkningsskyddsrum\nBeslut\nKommunstyrelsen tillstyrker stadsledningskontorets förslag och föreslår att\nkommunfullmäktige beslutar:\nStadsfastighetsnämnden får i uppdrag att fortsätta planeringen av Otterhällans\nbefolkningsskyddsrum med en investeringsram på 410 mnkr i 2026 års prisnivå.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 9 november 2026.\nYttrande från M, D, L, KD och SD den 2 december 2026.\n\nProtokollsanteckning\nRepresentanterna från M, D, L och SD antecknar som yttrande en skrivelse från\nden 2 december 2026.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 229",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "tillstyrkan_kf",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§782",
+      "typ": "paragraf",
+      "label": "§ 782 Redovisning av uppdrag att föreslå förflyttning av kommunala huvudkontor och verksamheter till nordost",
+      "data": {
+        "paragrafNr": "782",
+        "ärendeNr": "SLK-2026-00081",
+        "rubrik": "Redovisning av uppdrag att föreslå förflyttning av kommunala huvudkontor och verksamheter till nordost",
+        "fulltext": "§ 782 Ärendenummer SLK-2026-00081\nRedovisning av uppdrag att föreslå förflyttning av\nkommunala huvudkontor och verksamheter till nordost\nBeslut\nPå förslag av ordföranden Jonas Attenius (S):\nÄrendet bordläggs till sammanträdet den 20 januari 2027.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 10 november 2026.\nYrkande från SD den 4 december 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§783",
+      "typ": "paragraf",
+      "label": "§ 783 Revidering av Göteborgs Stads regler för arvoden och ersättningar",
+      "data": {
+        "paragrafNr": "783",
+        "ärendeNr": "SLK-2026-00331",
+        "rubrik": "Revidering av Göteborgs Stads regler för arvoden och ersättningar",
+        "fulltext": "§ 783 Ärendenummer SLK-2026-00331\nRevidering av Göteborgs Stads regler för arvoden och\nersättningar\nBeslut\nKommunstyrelsen tillstyrker arvodesberedningens förslag i skrivelse den 27 maj 2026,\nreviderad den 19 november 2026 och föreslår att kommunfullmäktige beslutar:\n1. Göteborgs Stads regler för arvoden och ersättningar revideras i enlighet med bilaga 6\ntill arvodesberedningens förslag och gäller från den 1 januari 2027.\n2. Grundarvodet för år 2027 fastställs till 73 900 kronor.\n3. Arvodet för heltidsarvoderad förtroendevald för år 2027 fastställs till 73 900 kronor\nper månad. Arvodet för kommunstyrelsens ordförande fastställs till 95 700 kronor per\nmånad och för kommunstyrelsens förste och andre vice ordförande till 90 700 kronor\nper månad.\n\nVal av justerare\nDå ordinarie justerare Axel Josefson (M) inte deltar i handläggningen av ärendet på grund\nav jäv utses Viktoria Tryggvadottir Rolka (S) att jämte ordföranden justera protokollet\nunder denna paragraf.\n\nTidigare behandling\nBordlagt den 17 juni 2026, § 452, den 19 augusti 2026, § 511, den 30 september 2026,\n§ 599, den 14 oktober 2026, § 648 och den 28 oktober 2026, § 692.\nÅterremitterat den 11 november 2026, § 727.\n\nHandlingar\nSkrivelse från arvodesberedningen den 27 maj 2026, reviderad den 19 november 2026.\nYttrande från M, D, L, KD och SD den 9 december 2026.\n\nJäv\nAxel Josefson (M), Hampus Magnusson (M), Martin Wannholt (D),\nJörgen Fogelklou (SD), Axel Darvik (L), Nina Miskovsky (M), Anneli Rhedin (M) och\nEmmyly Bönfors (C) deltar inte i handläggningen av ärendet på grund av jäv.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 226",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§784",
+      "typ": "paragraf",
+      "label": "§ 784 Göteborgs Stads nomineringar till Göteborgsregionens kommunalförbund",
+      "data": {
+        "paragrafNr": "784",
+        "ärendeNr": "SLK-2026-00005",
+        "rubrik": "Göteborgs Stads nomineringar till Göteborgsregionens kommunalförbund",
+        "fulltext": "§ 784 Ärendenummer SLK-2026-00005\nGöteborgs Stads nomineringar till Göteborgsregionens\nkommunalförbund\nBeslut\nTill Göteborgsregionens kommunalförbund nomineras:\nAntagningsnämnden\n1. Parisa Rezaeivar (S)\n2. Henrik Sjöstrand (M)\n3. Joakim Byvik (V)\n4. Axel Darvik (L)\nBeredningsgruppen för arbetsmarknad\n1. Gustav Engbusk (S)\n2. Anders Svensson (M)\n3. Tony Haddou (V)\nBeredningsgruppen för miljö och samhällsbyggnad\n1. Camilla Widman (S)\n2. På förslag av Martin Wannholt (D):\nNomineringen avseende (D) bordläggs till sammanträdet den 16 december 2026.\n3. Petra Elf (MP)\nBeredningsgrupp för social välfärd\n1. Andreas Sjöö (S)\n2. Dan-Ove Marcelind (KD)\n3. Hannah Klang (V)\n\nHandling\nGöteborgs Stads nomineringar till Göteborgsregionens kommunalförbund.\n\nProtokollsutdrag skickas till\nGöteborgsregionens kommunalförbund\nValberedningen\nDe nominerade",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§785",
+      "typ": "paragraf",
+      "label": "§ 785 Nominering av ledamot till Kommuninvest ekonomisk förening",
+      "data": {
+        "paragrafNr": "785",
+        "ärendeNr": "SLK-2026-01082",
+        "rubrik": "Nominering av ledamot till Kommuninvest ekonomisk förening",
+        "fulltext": "§ 785 Ärendenummer SLK-2026-01082\nNominering av ledamot till Kommuninvest ekonomisk\nförening\nBeslut\nPå förslag av ordföranden Jonas Attenius (S):\nÄrendet bordläggs till sammanträdet den 16 december 2026.\n\nHandling\nStadsledningskontorets tjänsteutlåtande den 4 november 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§786",
+      "typ": "paragraf",
+      "label": "§ 786 Uppräkning av förrättningsarvoden för förtroendevalda för år 2027",
+      "data": {
+        "paragrafNr": "786",
+        "ärendeNr": "SLK-2026-01037",
+        "rubrik": "Uppräkning av förrättningsarvoden för förtroendevalda för år 2027",
+        "fulltext": "§ 786 Ärendenummer SLK-2026-01037\nUppräkning av förrättningsarvoden för förtroendevalda för år\n2027\nBeslut\nEnligt stadsledningskontorets förslag:\nFörrättningsarvodet för sammanträde eller förrättning 2027 som varar upp till fyra timmar\nfastställs till 1 050 kronor. Om förrättningen överstiger fyra timmar fastställs\nförrättningsarvodet till 1 695 kronor. För förrättning upp till 30 minuter fastställs arvodet\ntill 275 kronor. Beloppet 1 695 kronor gäller också för deltagande i sammanträde med\nkommunfullmäktige.\n\nHandling\nStadsledningskontorets tjänsteutlåtande den 23 november 2026.\n\nProtokollsutdrag skickas till\nStadens nämnder och bolag genom stadsledningskontoret",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "org-stadens-nämnd",
+      "typ": "organisation",
+      "label": "Stadens nämnd",
+      "data": {}
+    },
+    {
+      "id": "ks-2026-12-09-§787",
+      "typ": "paragraf",
+      "label": "§ 787 Förordnande av politiska sekreterare för mandatperioden 2027–2030",
+      "data": {
+        "paragrafNr": "787",
+        "ärendeNr": "SLK-2026-00008",
+        "rubrik": "Förordnande av politiska sekreterare för mandatperioden 2027–2030",
+        "fulltext": "§ 787 Ärendenummer SLK-2026-00008\nFörordnande av politiska sekreterare för mandatperioden\n2027–2030\nBeslut\nFöljande personer förordnas som politiska sekreterare för tiden 2027–2030. Avvikande\nstart- och slutdatum anges inom parentes vid respektive namn:\n1. Josef Akar, Sofia Kodelja, Gustav Öberg, Ruben Malmström, Agnes Hedin,\nHannes Hurtig, Lenita Strandberg, Louise Warenius, Oskar Nesic Andersson,\nFelix Oderth och Elisabeth Hulter (t.o.m. 2027-03-31) förordnas som politiska\nsekreterare för S.\n2. John Edström, Nils Brodin, Beatrice Klein, Kajsa Lind (fr.o.m. 2027-01-11),\nArne Hellmark (fr.o.m. 2027-01-11), Jakob Gometz (fr.o.m. 2027-01-11),\nMikaela Del Valle (fr.o.m. 2027-01-14), Hanna Bräcknell (fr.o.m. 2027-01-18),\nHala Douglah (fr.o.m. 2027-01-20) och Emma Eliasson Åström (fr.o.m. 2027-02-08)\nförordnas som politiska sekreterare för V.\n3. Klas Eriksson, Stina Sewén, Max Reijer, Anna Skrapste, Alva Bergström\n(fr.o.m. 2027-01-08), Axel Lundholm Ericson (fr.o.m. 2027-01-08),\nAlexander Sjöberg (fr.o.m. 2027-01-08) och Martin Jordö (fr.o.m. 2027-01-08)\nförordnas som politiska sekreterare för MP.\n4. Sebastian Hellqvist, Hannah Lind, Love Josefsson och Linus Mondschein förordnas\nsom politiska sekreterare för M.\n5. Veronica Öjeskär, Mattias Arvidsson och Mariette Höij (t.o.m. 2027-02-28)\nförordnas som politiska sekreterare för D.\n6. Fredrik Lundgren och Abraham Staifo (t.o.m. 2027-12-31) förordnas som politiska\nsekreterare för L.\n7. Erik Palmgren och Mathias Axelsson förordnas som politiska sekreterare för KD.\n8. För anställningen gäller kommunallagens bestämmelser om politiska tjänstemän.\n9. Lön och övriga anställningsvillkor fastställs av kommunstyrelsens arbetsutskott.\n\nProtokollsutdrag skickas till\nKommunstyrelsens arbetsutskott\nStadsledningskontoret/Kontorsledning\nDe förordnade",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "org-kommunstyrelsen",
+      "typ": "organisation",
+      "label": "Kommunstyrelsen",
+      "data": {}
+    },
+    {
+      "id": "ks-2026-12-09-§788",
+      "typ": "paragraf",
+      "label": "§ 788 Motion av Eva Flyborg (L) och Kristina Bergman Alme (L) om stärkt trygghet och skydd mot sexuella övergrepp inom äldreomsorgen",
+      "data": {
+        "paragrafNr": "788",
+        "ärendeNr": "SLK-2026-00664",
+        "rubrik": "Motion av Eva Flyborg (L) och Kristina Bergman Alme (L) om stärkt trygghet och skydd mot sexuella övergrepp inom äldreomsorgen",
+        "fulltext": "§ 788 Ärendenummer SLK-2026-00664\nMotion av Eva Flyborg (L) och Kristina Bergman Alme (L) om\nstärkt trygghet och skydd mot sexuella övergrepp inom\näldreomsorgen\nBeslut\nKommunstyrelsen föreslår att kommunfullmäktige beslutar:\nDen av Eva Flyborg och Kristina Bergman Alme väckta motionen avslås.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 9 november 2026.\nYrkande från L, M, D, KD och SD den 4 december 2026.\nTilläggsyrkande från SD den 4 december 2026.\nYttrande från S, V och MP den 4 december 2026.\n\nYrkanden\nAxel Darvik (L) och Jörgen Fogelklou (SD) yrkar bifall till yrkande från\nL, M, D, KD och SD den 4 december 2026 och tilläggsyrkande från SD\nden 4 december 2026.\nMarina Johansson (S) yrkar att motionen ska avstyrkas och avslag på tilläggsyrkande från\nSD den 4 december 2026.\n\nPropositionsordning\nOrdföranden Jonas Attenius (S) ställer propositioner på yrkandena och finner att\nkommunstyrelsen beslutat avstyrka motionen.\nTilläggsyrkandet från SD har därmed fallit.\n\nProtokollsanteckning\nRepresentanterna från S, V och MP antecknar som yttrande en skrivelse från\nden 4 december 2026.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 230",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "avslag",
+        "yrkanden": [
+          {
+            "namn": "Axel Darvik och Jörgen Fogelklou",
+            "parti": "SD",
+            "typ": "yrkande från"
+          },
+          {
+            "namn": "Marina Johansson",
+            "parti": "S",
+            "typ": "att motionen ska avstyrkas och avslag på tilläggsyrkande från"
+          }
+        ],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§789",
+      "typ": "paragraf",
+      "label": "§ 789 Motion av Emmyly Bönfors (C) och Hans Arby (C) om tågstopp i Säve",
+      "data": {
+        "paragrafNr": "789",
+        "ärendeNr": "SLK-2026-00426",
+        "rubrik": "Motion av Emmyly Bönfors (C) och Hans Arby (C) om tågstopp i Säve",
+        "fulltext": "§ 789 Ärendenummer SLK-2026-00426\nMotion av Emmyly Bönfors (C) och Hans Arby (C) om\ntågstopp i Säve\nBeslut\nKommunstyrelsen föreslår att kommunfullmäktige beslutar:\nDen av Emmyly Bönfors och Hans Arby väckta motionen avslås.\n\nHandling\nStadsledningskontorets tjänsteutlåtande den 6 november 2026.\n\nYrkanden\nHampus Magnusson (M) yrkar att motionen ska tillstyrkas.\nOrdföranden Jonas Attenius (S) yrkar att motionen ska avstyrkas.\n\nPropositionsordning\nOrdföranden ställer propositioner på yrkandena och finner att kommunstyrelsen beslutat\navstyrka motionen.\n\nProtokollsanteckning\nEmmyly Bönfors (C) antecknar följande till protokollet: Om jag hade fått yrka så hade\njag yrkat bifall till motionen.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 231",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "avslag",
+        "yrkanden": [
+          {
+            "namn": "Hampus Magnusson",
+            "parti": "M",
+            "typ": "att motionen ska tillstyrkas"
+          }
+        ],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§790",
+      "typ": "paragraf",
+      "label": "§ 790 Motion av Jörgen Fogelklou (SD) och Emma Altenhammar (SD) om att avveckla arbetet med Agenda 2030",
+      "data": {
+        "paragrafNr": "790",
+        "ärendeNr": "SLK-2026-00433",
+        "rubrik": "Motion av Jörgen Fogelklou (SD) och Emma Altenhammar (SD) om att avveckla arbetet med Agenda 2030",
+        "fulltext": "§ 790 Ärendenummer SLK-2026-00433\nMotion av Jörgen Fogelklou (SD) och Emma Altenhammar\n(SD) om att avveckla arbetet med Agenda 2030\nBeslut\nPå förslag av Hampus Magnusson (M):\nÄrendet bordläggs till sammanträdet den 16 december 2026.\n\nHandling\nStadsledningskontorets tjänsteutlåtande den 12 november 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§791",
+      "typ": "paragraf",
+      "label": "§ 791 Remiss från Utbildningsdepartementet - Betänkandet En ny speciallärarutbildning (SOU 2026:50)",
+      "data": {
+        "paragrafNr": "791",
+        "ärendeNr": "SLK-2026-00845",
+        "rubrik": "Remiss från Utbildningsdepartementet - Betänkandet En ny speciallärarutbildning (SOU 2026:50)",
+        "fulltext": "§ 791 Ärendenummer SLK-2026-00845\nRemiss från Utbildningsdepartementet - Betänkandet En ny\nspeciallärarutbildning (SOU 2026:50)\nBeslut\nEnligt stadsledningskontorets förslag:\nYttrande över remiss En ny speciallärarutbildning (SOU 2026:50), i enlighet med\nbilaga 6 till stadsledningskontorets tjänsteutlåtande, översänds till Utbildningsdepartementet.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 25 november 2026.\nYttrande från L, M, D, KD och SD den 4 december 2026.\n\nYrkanden\nHampus Magnusson (M) yrkar bifall till utredningen.\nOrdföranden Jonas Attenius (S) yrkar bifall till stadsledningskontorets förslag.\n\nPropositionsordning\nOrdföranden ställer propositioner på yrkandena och finner att det egna yrkandet bifallits.\n\nProtokollsanteckning\nRepresentanterna från L, M, D och SD antecknar som yttrande en skrivelse från\nden 4 december 2026.\n\nProtokollsutdrag skickas till\nSkrivelse till Utbildningsdepartementet\nFörskolenämnden\nGrundskolenämnden\nUtbildningsnämnden\nNämnden för arbetsmarknad och vuxenutbildning",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bifall",
+        "yrkanden": [
+          {
+            "namn": "Hampus Magnusson",
+            "parti": "M",
+            "typ": "utredningen"
+          }
+        ],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§792",
+      "typ": "paragraf",
+      "label": "§ 792 Remiss från Socialdepartementet - Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte (Ds 2026:18)",
+      "data": {
+        "paragrafNr": "792",
+        "ärendeNr": "SLK-2026-00861",
+        "rubrik": "Remiss från Socialdepartementet - Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan socialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte (Ds 2026:18)",
+        "fulltext": "§ 792 Ärendenummer SLK-2026-00861\nRemiss från Socialdepartementet - Slutredovisning av\ntilläggsuppdraget om stärkt samverkan mellan socialtjänst\noch barn- och ungdomspsykiatri i brottsförebyggande syfte\n(Ds 2026:18)\nBeslut\nEnligt stadsledningskontorets förslag:\nYttrande över remiss Slutredovisning av tilläggsuppdraget om stärkt samverkan mellan\nsocialtjänst och barn- och ungdomspsykiatri i brottsförebyggande syfte (Ds 2026:18), i\nenlighet med bilaga 2 till stadsledningskontorets tjänsteutlåtande, översänds till\nSocialdepartementet.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 9 november 2026.\nYrkande från SD den 4 december 2026.\n\nYrkanden\nJenny Broman (V) och Hampus Magnusson (M) yrkar bifall till stadsledningskontorets\nförslag och avslag på yrkande från SD den 4 december 2026.\nJörgen Fogelklou (SD) yrkar bifall till yrkande från SD den 4 december 2026.\n\nPropositionsordning\nOrdföranden Jonas Attenius (S) ställer propositioner på yrkandena och finner att\nJenny Bromans och Hampus Magnussons yrkande bifallits.\n\nReservation\nJörgen Fogelklou (SD) reserverar sig mot beslutet till förmån för det egna yrkandet.\n\nProtokollsutdrag skickas till\nSkrivelse till Socialdepartementet",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bifall",
+        "yrkanden": [
+          {
+            "namn": "Jenny Broman och Hampus Magnusson",
+            "parti": "M",
+            "typ": "stadsledningskontorets"
+          },
+          {
+            "namn": "Jörgen Fogelklou",
+            "parti": "SD",
+            "typ": "yrkande från SD den 4 december 2026"
+          }
+        ],
+        "reservationer": [
+          "Jörgen Fogelklou (SD) reserverar sig mot beslutet till förmån för det egna yrkandet."
+        ]
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§793",
+      "typ": "paragraf",
+      "label": "§ 793 Redovisning av uppdrag att genomföra en översyn av stadens bolagsstyrning",
+      "data": {
+        "paragrafNr": "793",
+        "ärendeNr": "SLK-2025-00589",
+        "rubrik": "Redovisning av uppdrag att genomföra en översyn av stadens bolagsstyrning",
+        "fulltext": "§ 793 Ärendenummer SLK-2025-00589\nRedovisning av uppdrag att genomföra en översyn av\nstadens bolagsstyrning\nBeslut\nPå förslag av ordföranden Jonas Attenius (S):\nÄrendet bordläggs till sammanträdet den 16 december 2026.\n\nTidigare behandling\nBordlagt den 14 oktober 2026, § 662, den 28 oktober 2026, § 694,\nden 11 november 2026, § 729 och den 25 november 2026, § 759.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 2 oktober 2026.\nYrkande från SD den 23 oktober 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§794",
+      "typ": "paragraf",
+      "label": "§ 794 Aktualitetsprövning av stadenövergripande styrande dokument 2026",
+      "data": {
+        "paragrafNr": "794",
+        "ärendeNr": "SLK-2026-01043",
+        "rubrik": "Aktualitetsprövning av stadenövergripande styrande dokument 2026",
+        "fulltext": "§ 794 Ärendenummer SLK-2026-01043\nAktualitetsprövning av stadenövergripande styrande\ndokument 2026\nBeslut\nPå förslag av Hampus Magnusson (M):\nÄrendet bordläggs till sammanträdet den 16 december 2026.\n\nTidigare behandling\nBordlagt den 25 november 2026, § 745.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 30 oktober 2026.\nYrkande från SD den 18 november 2026.\nYrkande från MP, S och V den 3 december 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§795",
+      "typ": "paragraf",
+      "label": "§ 795 Revidering av Göteborgs Stads riktlinje för stöd till anhöriga som stödjer eller vårdar närstående",
+      "data": {
+        "paragrafNr": "795",
+        "ärendeNr": "SLK-2026-00591",
+        "rubrik": "Revidering av Göteborgs Stads riktlinje för stöd till anhöriga som stödjer eller vårdar närstående",
+        "fulltext": "§ 795 Ärendenummer SLK-2026-00591\nRevidering av Göteborgs Stads riktlinje för stöd till anhöriga\nsom stödjer eller vårdar närstående\nBeslut\nKommunstyrelsen tillstyrker stadsledningskontorets förslag med tillägg enligt yrkande\nfrån S, V och MP den 4 december 2026 och föreslår att kommunfullmäktige beslutar:\n1. Göteborgs Stads riktlinje för stöd till anhöriga som stödjer eller vårdar närstående\nrevideras i enlighet med bilagan till stadsledningskontorets tjänsteutlåtande.\n2. Nämnden för funktionsstöd får i uppdrag att genomföra en fördjupad utredning som\nger förslag på hur avlösarservice enligt socialtjänstlagen kan utföras utanför hemmet\noch hur en sådan insats kan införlivas i den aktuella riktlinjen. Ekonomiska aspekter\nska belysas inom ramen för utredningen.\n\nTidigare behandling\nBordlagt den 25 november 2026, § 750.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 29 oktober 2026.\nTilläggsyrkande från KD, M, D och L den 20 november 2026.\nTilläggsyrkande från SD den 20 november 2026.\nTilläggsyrkande från S, V och MP den 4 december 2026.\n\nYrkanden\nMarina Johansson (S) yrkar bifall till stadsledningskontorets förslag och tilläggsyrkande\nfrån S, V och MP den 4 december 2026 samt avslag på övriga yrkanden.\nJörgen Fogelklou (SD) yrkar bifall till stadsledningskontorets förslag och\ntilläggsyrkandena från KD, M, D och L den 20 november 2026 och SD\nden 20 november 2026.\nHampus Magnusson (M) yrkar bifall till stadsledningskontorets förslag och\ntilläggsyrkande från KD, M, D och L den 20 november 2026 samt avslag på övriga\nyrkanden.\n\nPropositionsordning\nKommunstyrelsen beslutar först att bifalla stadsledningskontorets förslag.\nOrdföranden Jonas Attenius (S) ställer härefter propositioner på bifall respektive avslag\npå tilläggsyrkandet från S, V och MP och finner att det bifallits.\nOrdföranden ställer därefter propositioner på bifall respektive avslag på tilläggsyrkandet\nfrån KD, M, D och L och finner att det avslagits.\nOrdföranden ställer slutligen propositioner på bifall respektive avslag på tilläggsyrkandet\nfrån SD och finner att det avslagits.\n\nReservation\nJörgen Fogelklou (SD) reserverar sig mot beslutet till förmån för det egna yrkandet.\n\nProtokollsutdrag skickas till\nKF Handling 2026 nr 232",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bifall",
+        "yrkanden": [
+          {
+            "namn": "Marina Johansson",
+            "parti": "S",
+            "typ": "stadsledningskontorets förslag och tilläggsyrkande"
+          },
+          {
+            "namn": "Jörgen Fogelklou",
+            "parti": "SD",
+            "typ": "stadsledningskontorets förslag och"
+          },
+          {
+            "namn": "Hampus Magnusson",
+            "parti": "M",
+            "typ": "stadsledningskontorets förslag och"
+          }
+        ],
+        "reservationer": [
+          "Jörgen Fogelklou (SD) reserverar sig mot beslutet till förmån för det egna yrkandet."
+        ]
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§796",
+      "typ": "paragraf",
+      "label": "§ 796 Motion av Mariah ben Salem Dynehäll (L) om utveckling och införande av digitalt ärendehanteringssystem för företag",
+      "data": {
+        "paragrafNr": "796",
+        "ärendeNr": "SLK-2025-01094",
+        "rubrik": "Motion av Mariah ben Salem Dynehäll (L) om utveckling och införande av digitalt ärendehanteringssystem för företag",
+        "fulltext": "§ 796 Ärendenummer SLK-2025-01094\nMotion av Mariah ben Salem Dynehäll (L) om utveckling och\ninförande av digitalt ärendehanteringssystem för företag\nBeslut\nPå förslag av ordföranden Jonas Attenius (S):\nÄrendet bordläggs till sammanträdet den 16 december 2026.\n\nTidigare behandling\nBordlagt den 11 november 2026, § 725 och den 25 november 2026, § 765.\n\nHandlingar\nStadsledningskontorets tjänsteutlåtande den 12 oktober 2026.\nYttrande från SD den 6 november 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bordläggning",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§797",
+      "typ": "paragraf",
+      "label": "§ 797 Genomförandeplan 2027",
+      "data": {
+        "paragrafNr": "797",
+        "ärendeNr": "SLK-2026-01197",
+        "rubrik": "Genomförandeplan 2027",
+        "fulltext": "§ 797 Ärendenummer SLK-2026-01197\nGenomförandeplan 2027\nBeslut\nEnligt yrkande från S, V och MP:\nGenomförandeplan för budget för kommunstyrelsen 2027 antas i enlighet med bilaga 1\ntill yrkandet från S, V och MP.\n\nHandlingar\nYrkande från S, V och MP den 2 december 2026.\nYttrande från M, D, L, KD och SD den 9 december 2026.\n\nYrkanden\nOrdföranden Jonas Attenius (S) yrkar bifall till yrkande från S, V och MP\nden 2 december 2026.\nHampus Magnusson (M) yrkar avslag på yrkande från S, V och MP\nden 2 december 2026.\n\nPropositionsordning\nOrdföranden ställer propositioner på bifall respektive avslag på yrkandet från\nS, V och MP och finner att det bifallits. Omröstning begärs.\n\nOmröstning\nGodkänd voteringsproposition: \"Ja för bifall och Nej för avslag på yrkandet från\nS, V och MP.\"\nMarie Brynolfsson (V), Viktoria Tryggvadottir Rolka (S), Blerta Hoti Singh (S),\nJenny Broman (V), Marina Johansson (S), Karin Pleijel (MP) och ordföranden\nJonas Attenius (S) röstar Ja (7).\nAxel Josefson (M), Hampus Magnusson (M), Martin Wannholt (D),\nJörgen Fogelklou (SD), Axel Darvik (L) och tjänstgörande ersättaren\nNina Miskovsky (M) röstar Nej (6).\n\nProtokollsanteckning\nRepresentanterna från M, D, L och SD antecknar som yttrande en skrivelse från\nden 9 december 2026.\n\nReservationer\nAxel Josefson (M), Hampus Magnusson (M), Martin Wannholt (D), Jörgen Fogelklou (SD),\nAxel Darvik (L) och tjänstgörande ersättaren Nina Miskovsky (M) reserverar sig mot\nbeslutet.\n\nProtokollsutdrag skickas till\nStadsledningskontoret",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "bifall",
+        "yrkanden": [
+          {
+            "namn": "Hampus Magnusson",
+            "parti": "M",
+            "typ": "på yrkande från S, V och MP"
+          }
+        ],
+        "reservationer": [],
+        "votering": {
+          "ja": 7,
+          "nej": 6,
+          "avstår": 0,
+          "proposition": "Ja för bifall och Nej för avslag på yrkandet från S, V och MP.",
+          "jaBetyder": "bifall",
+          "nejBetyder": "avslag",
+          "verified": true
+        }
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§798",
+      "typ": "paragraf",
+      "label": "§ 798 Stadsdirektörens anmälningar",
+      "data": {
+        "paragrafNr": "798",
+        "ärendeNr": "SLK-2026-00014",
+        "rubrik": "Stadsdirektörens anmälningar",
+        "fulltext": "§ 798 Ärendenummer SLK-2026-00014\nStadsdirektörens anmälningar\nBeslut\nInga anmälningar förekom.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§799",
+      "typ": "paragraf",
+      "label": "§ 799 Inkomna remisser till Göteborgs Stad, 2026",
+      "data": {
+        "paragrafNr": "799",
+        "ärendeNr": "SLK-2026-00041",
+        "rubrik": "Inkomna remisser till Göteborgs Stad, 2026",
+        "fulltext": "§ 799 Ärendenummer SLK-2026-00041\nInkomna remisser till Göteborgs Stad, 2026\nBeslut\nAntecknas.\n\nHandling\nRemisslista till kommunstyrelsen, 2026-12-09.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§800",
+      "typ": "paragraf",
+      "label": "§ 800 Inkomna skrivelser och vidtagna åtgärder, 2026",
+      "data": {
+        "paragrafNr": "800",
+        "ärendeNr": "SLK-2026-00042",
+        "rubrik": "Inkomna skrivelser och vidtagna åtgärder, 2026",
+        "fulltext": "§ 800 Ärendenummer SLK-2026-00042\nInkomna skrivelser och vidtagna åtgärder, 2026\nBeslut\nAntecknas.\n\nHandling\nAnmälan om inkomna skrivelser och vidtagna åtgärder, kommunstyrelsen 2026-12-09.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§801",
+      "typ": "paragraf",
+      "label": "§ 801 Stadsledningskontorets rapporter över delegationsbeslut 2026 - Redovisning till kommunstyrelsen",
+      "data": {
+        "paragrafNr": "801",
+        "ärendeNr": "SLK-2026-00031",
+        "rubrik": "Stadsledningskontorets rapporter över delegationsbeslut 2026 - Redovisning till kommunstyrelsen",
+        "fulltext": "§ 801 Ärendenummer SLK-2026-00031\nStadsledningskontorets rapporter över delegationsbeslut\n2026 - Redovisning till kommunstyrelsen\nBeslut\nInga delegationsbeslut anmälda till sammanträdet.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§802",
+      "typ": "paragraf",
+      "label": "§ 802 Stadsrevisionens kommande granskning av stadens arbete med den sverigefinska minoritetens rättigheter",
+      "data": {
+        "paragrafNr": "802",
+        "ärendeNr": "SLK-2026-01144",
+        "rubrik": "Stadsrevisionens kommande granskning av stadens arbete med den sverigefinska minoritetens rättigheter",
+        "fulltext": "§ 802 Ärendenummer SLK-2026-01144\nStadsrevisionens kommande granskning av stadens arbete\nmed den sverigefinska minoritetens rättigheter\nBeslut\nAntecknas.\n\nHandling\nGranskning av stadens arbete med den sverigefinska minoritetens rättigheter, 2026-11-17.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§803",
+      "typ": "paragraf",
+      "label": "§ 803 Protokoll från kommunstyrelsens personalutskott 2026-11-18",
+      "data": {
+        "paragrafNr": "803",
+        "ärendeNr": "SLK-2026-00024",
+        "rubrik": "Protokoll från kommunstyrelsens personalutskott 2026-11-18",
+        "fulltext": "§ 803 Ärendenummer SLK-2026-00024\nProtokoll från kommunstyrelsens personalutskott 2026-11-18\nBeslut\nAntecknas.\n\nHandling\nProtokoll från kommunstyrelsens personalutskott 2026-11-18.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§804",
+      "typ": "paragraf",
+      "label": "§ 804 Förvaltningens samverkansgrupp (FSG) - Protokoll och bilagor 2026",
+      "data": {
+        "paragrafNr": "804",
+        "ärendeNr": "SLK-2026-00128",
+        "rubrik": "Förvaltningens samverkansgrupp (FSG) - Protokoll och bilagor 2026",
+        "fulltext": "§ 804 Ärendenummer SLK-2026-00128\nFörvaltningens samverkansgrupp (FSG) - Protokoll och\nbilagor 2026\nBeslut\nAntecknas.\n\nHandling\nProtokoll från den 4 november 2026.",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    },
+    {
+      "id": "ks-2026-12-09-§805",
+      "typ": "paragraf",
+      "label": "§ 805 Protokoll från kommunstyrelsens arvodesberedning 2026-11-19",
+      "data": {
+        "paragrafNr": "805",
+        "ärendeNr": "SLK-2026-00035",
+        "rubrik": "Protokoll från kommunstyrelsens arvodesberedning 2026-11-19",
+        "fulltext": "§ 805 Ärendenummer SLK-2026-00035\nProtokoll från kommunstyrelsens arvodesberedning\n2026-11-19\nBeslut\nAntecknas.\n\nHandling\nProtokoll från kommunstyrelsens arvodesberedning 2026-11-19.\n\nUndertecknat av följande personer\n\nJonas Attenius\nDatum:\n\n2026-12-18 13:53:01\n\nAxel Josefson\nDatum:\n\n2026-12-18 10:34:56\n\nViktoria Tryggvadottir Rolka\nDatum:\n\n2026-12-18 16:17:17\n\nUnderskriftstjänst:\n\nCiceron SendSign\n\n© twoday\n\nDokumentet är signerat av Ciceron DoÄ\n\nOrganisation\nOrganisation:\n\nStadsledningskontoret\n\nOrganisationsnr: 2120001355\nE-post:\n\n© twoday\n\nstadsledningskontoret@stadshuset.goteborg.se",
+        "datum": "2026-12-09",
+        "organ": "Kommunstyrelsen",
+        "beslut": "beslut",
+        "yrkanden": [],
+        "reservationer": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "ks-2026-12-09-§778",
+      "to": "kf-handling-2026-227",
+      "typ": "hänvisar_till",
+      "label": "KF Handling 2026 nr 227"
+    },
+    {
+      "from": "ks-2026-12-09-§778",
+      "to": "org-gryaab-ab",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§778",
+      "to": "org-göteborgs-stadshus-ab",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§779",
+      "to": "org-stadsfastighetsnämnden",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§779",
+      "to": "org-stadsfastighetsnämnden-att-utreda-nämnden",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§780",
+      "to": "org-exploateringsnämnden",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§781",
+      "to": "kf-handling-2026-229",
+      "typ": "hänvisar_till",
+      "label": "KF Handling 2026 nr 229"
+    },
+    {
+      "from": "ks-2026-12-09-§786",
+      "to": "org-stadens-nämnd",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§787",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "politiker-1066b779-9b54-4285-9063-9f2d52568e5b",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-54c7f824-76d1-4be8-bdfa-8ba8c6859b1c",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-9628c524-9710-471b-9f59-743cb62753f8",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-086446b9-bc31-4ce5-891c-a18706fba3fa",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-88786a94-ffef-40d9-856b-8e204db9a1be",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-50c3f501-388c-4be0-874a-6ca6951b0e91",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-a68b8532-69d6-412f-8a23-076b00afecd5",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_ja"
+    },
+    {
+      "from": "politiker-6b40b549-feaf-4b0b-a6ce-587309908bb3",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_nej"
+    },
+    {
+      "from": "politiker-8eee926c-a802-4a4c-a93b-8145f4c80f55",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_nej"
+    },
+    {
+      "from": "politiker-a75817be-37e6-474e-a0a8-94ba0aca8339",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_nej"
+    },
+    {
+      "from": "politiker-79df7a05-ddd0-4984-8b0c-c0066c2d9615",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_nej"
+    },
+    {
+      "from": "politiker-9987b4ed-8689-42b8-bf8c-445b0673bd86",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_nej"
+    },
+    {
+      "from": "politiker-3de5a108-95d1-4065-9101-8dae5b326e50",
+      "to": "ks-2026-12-09-§797",
+      "typ": "röstade_nej"
+    },
+    {
+      "from": "ks-2026-12-09-§799",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§801",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§803",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§803",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§805",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "ks-2026-12-09-§805",
+      "to": "org-kommunstyrelsen",
+      "typ": "hänvisar_till"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§777",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§778",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§779",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§780",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§781",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§782",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§783",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§784",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§785",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§786",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§787",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§788",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§789",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§790",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§791",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§792",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§793",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§794",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§795",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§796",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§797",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§798",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§799",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§800",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§801",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§802",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§803",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§804",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "möte-ks-2026-12-09",
+      "to": "ks-2026-12-09-§805",
+      "typ": "beslut_av"
+    },
+    {
+      "from": "politiker-a68b8532-69d6-412f-8a23-076b00afecd5",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-6b40b549-feaf-4b0b-a6ce-587309908bb3",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-1066b779-9b54-4285-9063-9f2d52568e5b",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-8eee926c-a802-4a4c-a93b-8145f4c80f55",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-54c7f824-76d1-4be8-bdfa-8ba8c6859b1c",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-9628c524-9710-471b-9f59-743cb62753f8",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-a75817be-37e6-474e-a0a8-94ba0aca8339",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-79df7a05-ddd0-4984-8b0c-c0066c2d9615",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-086446b9-bc31-4ce5-891c-a18706fba3fa",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-9987b4ed-8689-42b8-bf8c-445b0673bd86",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-88786a94-ffef-40d9-856b-8e204db9a1be",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-50c3f501-388c-4be0-874a-6ca6951b0e91",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-97bbf0fc-a6b3-4daa-9ef3-24f5e4926f53",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-3de5a108-95d1-4065-9101-8dae5b326e50",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-3fa38ad8-5d11-4003-b5f6-c95b2a603e3b",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-10c253de-1f09-431e-abe0-9f75e4d3f545",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    },
+    {
+      "from": "politiker-edf21e66-d2ab-4162-922b-a291a2a566ee",
+      "to": "möte-ks-2026-12-09",
+      "typ": "närvarade"
+    }
+  ]
+}

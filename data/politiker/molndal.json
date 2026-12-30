@@ -1,12 +1,12 @@
 {
   "kommun": "molndal",
   "källa": "https://molndal.tromanpublik.se/",
-  "hämtad": "2026-12-07T19:06:06.654Z",
+  "hämtad": "2026-12-30T12:10:03.711Z",
   "mandatperiod": {
     "från": "2022-10-15",
     "till": "2026-10-14"
   },
-  "antal": 228,
+  "antal": 229,
   "politiker": [
     {
       "id": "ed8b6e96-cdef-4212-8d91-7713b2086cd3",
@@ -72,7 +72,7 @@
           "till": "2026-12-31"
         },
         {
-          "organisation": "Klimatkommunerna",
+          "organisation": "Klimatkommunerna (representant)",
           "organisationId": "68f4ebfc-8f81-435e-8eaf-5ee9c98963fa",
           "roll": "Representant",
           "från": "2024-04-25",
@@ -136,7 +136,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ersättare",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Mölndalsåns vattenråd",
@@ -192,6 +192,13 @@
           "till": "2030-10-20"
         },
         {
+          "organisation": "Brottsförebyggande rådet",
+          "organisationId": "9ce1cbfc-1108-4397-9b61-f376f7334c01",
+          "roll": "Representant",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
+        },
+        {
           "organisation": "Kommunstyrelsen",
           "organisationId": "1bbc3fbc-f38e-4ca5-9ff0-18b29668dba3",
           "roll": "Ledamot",
@@ -217,7 +224,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ordförande",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         }
       ],
       "mandatperioder": [],
@@ -284,7 +291,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ersättare",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Göteborgsregionens beredningsgrupp, social välfärd",
@@ -326,6 +333,13 @@
           "till": "2026-12-31"
         },
         {
+          "organisation": "Brottsförebyggande rådet",
+          "organisationId": "9ce1cbfc-1108-4397-9b61-f376f7334c01",
+          "roll": "Representant",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
+        },
+        {
           "organisation": "Gruppledare i kommunfullmäktige",
           "organisationId": "1c24a7e0-6535-4e0c-aa56-8cf315406592",
           "roll": "Gruppledare",
@@ -351,7 +365,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ledamot",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         }
       ],
       "mandatperioder": [],
@@ -935,11 +949,11 @@
       "närstående": null
     },
     {
-      "id": "4723a379-84b7-46ff-83d8-f0aa9fe2fa4e",
-      "förnamn": "",
-      "efternamn": "Vakant",
+      "id": "e0c4ab78-a2b2-412e-a3b7-34f472e3e2cd",
+      "förnamn": "Hacer",
+      "efternamn": "Ok",
       "parti": "M",
-      "email": null,
+      "email": "hacer.ok@molndal.se",
       "uppdrag": [
         {
           "organisation": "Kommunfullmäktige",
@@ -947,6 +961,69 @@
           "roll": "Ledamot",
           "från": "2026-11-19",
           "till": "2030-10-14"
+        },
+        {
+          "organisation": "Kommunstyrelsen",
+          "organisationId": "1bbc3fbc-f38e-4ca5-9ff0-18b29668dba3",
+          "roll": "Ersättare",
+          "från": "2026-10-15",
+          "till": "2030-10-14"
+        },
+        {
+          "organisation": "Social- och arbetsmarknadsnämndens arbetsutskott",
+          "organisationId": "1133a17e-0727-4a94-9f31-dec4363394c4",
+          "roll": "Ersättare",
+          "från": "2023-01-04",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Utskottet för social hållbarhet, näringsliv och arbetsgivarfrågor",
+          "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
+          "roll": "Ersättare",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
+        },
+        {
+          "organisation": "Mölndals Parkerings AB",
+          "organisationId": "35d489a3-bf53-4dca-a834-a1b2d04641c4",
+          "roll": "Ordförande",
+          "från": "2026-09-18",
+          "till": "2027-04-21"
+        },
+        {
+          "organisation": "Lokalstrategiska utskottet",
+          "organisationId": "e4d2fb88-8028-46a0-9dec-623fe2798a8d",
+          "roll": "Ersättare",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
+        },
+        {
+          "organisation": "Skolnämndens arbetsutskott",
+          "organisationId": "e8bda2b0-2499-4d96-a560-c71311e59943",
+          "roll": "Ledamot",
+          "från": "2023-01-18",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Skolnämnden",
+          "organisationId": "03378669-da7f-4a17-812c-7650b3adab25",
+          "roll": "Ledamot",
+          "från": "2023-01-01",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Social- och arbetsmarknadsnämndens individutskott",
+          "organisationId": "19d20879-ba4b-4df8-aeb4-5c2bd16d3864",
+          "roll": "Ersättare",
+          "från": "2023-01-04",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Social- och arbetsmarknadsnämnden",
+          "organisationId": "f8fe4c9e-91fb-4841-8570-5c63e3028c53",
+          "roll": "Ledamot",
+          "från": "2023-01-01",
+          "till": "2026-12-31"
         }
       ],
       "mandatperioder": [],
@@ -1169,7 +1246,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ledamot",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Kommunstyrelsen",
@@ -1193,11 +1270,11 @@
           "till": "2026-12-31"
         },
         {
-          "organisation": "Miljönämndens arbetsutskott",
-          "organisationId": "8cd4131c-6120-42db-a357-d5480510319f",
-          "roll": "Ordförande",
-          "från": "2023-01-24",
-          "till": "2026-12-23"
+          "organisation": "Brottsförebyggande rådet",
+          "organisationId": "9ce1cbfc-1108-4397-9b61-f376f7334c01",
+          "roll": "Representant",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
         },
         {
           "organisation": "Kommunfullmäktige",
@@ -1520,13 +1597,6 @@
           "roll": "Ledamot",
           "från": "2026-10-15",
           "till": "2030-10-14"
-        },
-        {
-          "organisation": "Miljönämndens arbetsutskott",
-          "organisationId": "8cd4131c-6120-42db-a357-d5480510319f",
-          "roll": "Ersättare",
-          "från": "2023-01-24",
-          "till": "2026-12-23"
         },
         {
           "organisation": "Miljönämnden",
@@ -1962,7 +2032,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ledamot",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Social- och arbetsmarknadsnämndens individutskott",
@@ -1970,6 +2040,13 @@
           "roll": "Ledamot",
           "från": "2025-01-23",
           "till": "2026-12-31"
+        },
+        {
+          "organisation": "Brottsförebyggande rådet",
+          "organisationId": "9ce1cbfc-1108-4397-9b61-f376f7334c01",
+          "roll": "Representant",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
         },
         {
           "organisation": "Kommunstyrelsen",
@@ -2023,13 +2100,6 @@
           "roll": "Ledamot",
           "från": "2026-04-23",
           "till": "2027-04-21"
-        },
-        {
-          "organisation": "Miljönämndens arbetsutskott",
-          "organisationId": "8cd4131c-6120-42db-a357-d5480510319f",
-          "roll": "Vice ordförande",
-          "från": "2023-01-24",
-          "till": "2026-12-23"
         },
         {
           "organisation": "Kommunfullmäktige",
@@ -2135,7 +2205,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ersättare",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Social- och arbetsmarknadsnämndens arbetsutskott",
@@ -2344,7 +2414,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Ersättare",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Stadstrafikforum Göteborg, Mölndal, Partille",
@@ -2680,52 +2750,38 @@
       "närstående": null
     },
     {
-      "id": "d2f215f4-a827-4a0f-aa93-d564c846a236",
-      "förnamn": "Elin",
-      "efternamn": "Andersson",
+      "id": "f4175720-9823-42b4-ab09-59196348baaf",
+      "förnamn": "Catharina",
+      "efternamn": "Benzel",
       "parti": "L",
-      "email": "elin.andersson@molndal.se",
+      "email": "catharina.benzel@molndal.se",
       "uppdrag": [
-        {
-          "organisation": "Kvarnfallet Mölndal AB",
-          "organisationId": "44fb3e4c-fdba-477d-ae8d-4d8270412a0b",
-          "roll": "Vice ordförande",
-          "från": "2026-04-23",
-          "till": "2027-04-21"
-        },
         {
           "organisation": "Kommunfullmäktige",
           "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
           "roll": "Ledamot",
-          "från": "2026-10-15",
+          "från": "2026-12-09",
           "till": "2030-10-14"
         },
         {
-          "organisation": "Luftvårdsförbundet i Göteborgsregionen, styrelsen",
-          "organisationId": "6b63beec-7f96-4ea4-8fef-fd4f26bec661",
+          "organisation": "Utbildningsnämnden",
+          "organisationId": "cf1d71c6-4d41-4faf-aae3-3f1c156df106",
           "roll": "Ersättare",
-          "från": "2026-04-24",
-          "till": "2027-04-30"
-        },
-        {
-          "organisation": "Förvaltningshögskolans råd",
-          "organisationId": "b5b7da49-205b-4113-af87-954a41cf9e1e",
-          "roll": "Ersättare",
-          "från": "2023-01-25",
+          "från": "2023-01-01",
           "till": "2026-12-31"
         },
         {
-          "organisation": "Göteborgsregionens förbundsstyrelse",
-          "organisationId": "8f053af5-8daa-4ef4-bfdc-a50d57ca3494",
+          "organisation": "Gode män enligt fastighetsbildningslagen",
+          "organisationId": "04177d21-df7a-4971-af5e-797ded4f9612",
           "roll": "Ledamot",
           "från": "2023-01-01",
           "till": "2026-12-31"
         },
         {
-          "organisation": "Krisledningsnämnden",
-          "organisationId": "3f13d061-8709-435f-8ab8-af70ad5974f0",
-          "roll": "Vice ordförande",
-          "från": "2023-01-01",
+          "organisation": "Kultur- och fritidsnämnden",
+          "organisationId": "f6bf46f5-72c3-4e86-9884-4df51ae6aa38",
+          "roll": "Ersättare",
+          "från": "2023-05-25",
           "till": "2026-12-31"
         }
       ],
@@ -2758,7 +2814,7 @@
           "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
           "roll": "Vice ordförande",
           "från": "2026-10-21",
-          "till": "2030-10-15"
+          "till": "2030-10-20"
         },
         {
           "organisation": "Budgetberedningen",
@@ -2796,6 +2852,13 @@
           "till": "2030-10-14"
         },
         {
+          "organisation": "Brottsförebyggande rådet",
+          "organisationId": "9ce1cbfc-1108-4397-9b61-f376f7334c01",
+          "roll": "Representant",
+          "från": "2026-10-21",
+          "till": "2030-10-20"
+        },
+        {
           "organisation": "Skolnämndens arbetsutskott",
           "organisationId": "e8bda2b0-2499-4d96-a560-c71311e59943",
           "roll": "Vice ordförande",
@@ -2807,6 +2870,13 @@
           "organisationId": "1bbc3fbc-f38e-4ca5-9ff0-18b29668dba3",
           "roll": "Ersättare",
           "från": "2026-10-15",
+          "till": "2030-10-14"
+        },
+        {
+          "organisation": "Kommunfullmäktiges valberedning",
+          "organisationId": "f6474b76-da42-4838-ad9d-1440c8f504a5",
+          "roll": "Adjungerad",
+          "från": "2026-12-01",
           "till": "2030-10-14"
         },
         {
@@ -2886,6 +2956,13 @@
           "roll": "Adjungerad",
           "från": "2026-10-21",
           "till": "2030-10-20"
+        },
+        {
+          "organisation": "Kommunfullmäktiges valberedning",
+          "organisationId": "f6474b76-da42-4838-ad9d-1440c8f504a5",
+          "roll": "Adjungerad",
+          "från": "2026-12-01",
+          "till": "2030-10-14"
         }
       ],
       "mandatperioder": [],
@@ -2904,13 +2981,6 @@
           "roll": "Ledamot",
           "från": "2026-10-15",
           "till": "2030-10-14"
-        },
-        {
-          "organisation": "Miljönämndens arbetsutskott",
-          "organisationId": "8cd4131c-6120-42db-a357-d5480510319f",
-          "roll": "Ledamot",
-          "från": "2023-01-24",
-          "till": "2026-12-23"
         },
         {
           "organisation": "Kommunfullmäktige",
@@ -3208,87 +3278,6 @@
       "närstående": null
     },
     {
-      "id": "e0c4ab78-a2b2-412e-a3b7-34f472e3e2cd",
-      "förnamn": "Hacer",
-      "efternamn": "Ok",
-      "parti": "M",
-      "email": "hacer.ok@molndal.se",
-      "uppdrag": [
-        {
-          "organisation": "Kommunstyrelsen",
-          "organisationId": "1bbc3fbc-f38e-4ca5-9ff0-18b29668dba3",
-          "roll": "Ersättare",
-          "från": "2026-10-15",
-          "till": "2030-10-14"
-        },
-        {
-          "organisation": "Social- och arbetsmarknadsnämndens arbetsutskott",
-          "organisationId": "1133a17e-0727-4a94-9f31-dec4363394c4",
-          "roll": "Ersättare",
-          "från": "2023-01-04",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Utskottet för social hållbarhet, näringsliv och arbetsgivarfrågor",
-          "organisationId": "0faae397-6fe8-4c9c-af50-9289ba5dfdec",
-          "roll": "Ersättare",
-          "från": "2026-10-21",
-          "till": "2030-10-15"
-        },
-        {
-          "organisation": "Mölndals Parkerings AB",
-          "organisationId": "35d489a3-bf53-4dca-a834-a1b2d04641c4",
-          "roll": "Ordförande",
-          "från": "2026-09-18",
-          "till": "2027-04-21"
-        },
-        {
-          "organisation": "Lokalstrategiska utskottet",
-          "organisationId": "e4d2fb88-8028-46a0-9dec-623fe2798a8d",
-          "roll": "Ersättare",
-          "från": "2026-10-21",
-          "till": "2030-10-20"
-        },
-        {
-          "organisation": "Skolnämndens arbetsutskott",
-          "organisationId": "e8bda2b0-2499-4d96-a560-c71311e59943",
-          "roll": "Ledamot",
-          "från": "2023-01-18",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Kommunfullmäktige",
-          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
-          "roll": "Ersättare",
-          "från": "2026-10-15",
-          "till": "2030-10-14"
-        },
-        {
-          "organisation": "Skolnämnden",
-          "organisationId": "03378669-da7f-4a17-812c-7650b3adab25",
-          "roll": "Ledamot",
-          "från": "2023-01-01",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Social- och arbetsmarknadsnämndens individutskott",
-          "organisationId": "19d20879-ba4b-4df8-aeb4-5c2bd16d3864",
-          "roll": "Ersättare",
-          "från": "2023-01-04",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Social- och arbetsmarknadsnämnden",
-          "organisationId": "f8fe4c9e-91fb-4841-8570-5c63e3028c53",
-          "roll": "Ledamot",
-          "från": "2023-01-01",
-          "till": "2026-12-31"
-        }
-      ],
-      "mandatperioder": [],
-      "närstående": null
-    },
-    {
       "id": "8fb76f43-90f8-49db-a122-b0b4996f2eae",
       "förnamn": "Michael",
       "efternamn": "von Braun",
@@ -3517,6 +3506,38 @@
           "roll": "Ersättare",
           "från": "2026-10-15",
           "till": "2030-10-14"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null
+    },
+    {
+      "id": "b008ec51-c3de-43f6-ae6f-e80628d66e8e",
+      "förnamn": "Mats",
+      "efternamn": "Billing",
+      "parti": "M",
+      "email": "mats.billing@molndal.se",
+      "uppdrag": [
+        {
+          "organisation": "Kommunfullmäktige",
+          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
+          "roll": "Ersättare",
+          "från": "2026-11-19",
+          "till": "2030-10-14"
+        },
+        {
+          "organisation": "Nämndemän",
+          "organisationId": "6697dede-1a85-4f5c-8241-0f28883b5273",
+          "roll": "Nämndeman",
+          "från": "2024-10-16",
+          "till": "2027-12-31"
+        },
+        {
+          "organisation": "Miljönämnden",
+          "organisationId": "5268e011-738a-4432-b517-4cd88e36c885",
+          "roll": "Ersättare",
+          "från": "2024-11-27",
+          "till": "2026-12-31"
         }
       ],
       "mandatperioder": [],
@@ -3898,45 +3919,6 @@
       "närstående": null
     },
     {
-      "id": "f4175720-9823-42b4-ab09-59196348baaf",
-      "förnamn": "Catharina",
-      "efternamn": "Benzel",
-      "parti": "L",
-      "email": "catharina.benzel@molndal.se",
-      "uppdrag": [
-        {
-          "organisation": "Kommunfullmäktige",
-          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
-          "roll": "Ersättare",
-          "från": "2026-10-15",
-          "till": "2030-10-14"
-        },
-        {
-          "organisation": "Utbildningsnämnden",
-          "organisationId": "cf1d71c6-4d41-4faf-aae3-3f1c156df106",
-          "roll": "Ersättare",
-          "från": "2023-01-01",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Gode män enligt fastighetsbildningslagen",
-          "organisationId": "04177d21-df7a-4971-af5e-797ded4f9612",
-          "roll": "Ledamot",
-          "från": "2023-01-01",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Kultur- och fritidsnämnden",
-          "organisationId": "f6bf46f5-72c3-4e86-9884-4df51ae6aa38",
-          "roll": "Ersättare",
-          "från": "2023-05-25",
-          "till": "2026-12-31"
-        }
-      ],
-      "mandatperioder": [],
-      "närstående": null
-    },
-    {
       "id": "4ffb41bc-329c-4f28-898b-7c5451276339",
       "förnamn": "Margareta",
       "efternamn": "Krakowski",
@@ -3969,6 +3951,52 @@
           "organisationId": "9058f412-8685-4762-bc7f-8ae0b619f34b",
           "roll": "Ersättare",
           "från": "2024-03-28",
+          "till": "2026-12-31"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null
+    },
+    {
+      "id": "766e26c5-e21b-49ee-baf6-a3b4315f4130",
+      "förnamn": "Lars Gunnar",
+      "efternamn": "Månsson",
+      "parti": "L",
+      "email": "lars.gunnar.mansson@molndal.se",
+      "uppdrag": [
+        {
+          "organisation": "Nämndemän",
+          "organisationId": "6697dede-1a85-4f5c-8241-0f28883b5273",
+          "roll": "Nämndeman",
+          "från": "2024-01-01",
+          "till": "2027-12-31"
+        },
+        {
+          "organisation": "Tekniska nämndens arbetsutskott",
+          "organisationId": "2855de60-7ff6-4756-89ac-721dc3d964d9",
+          "roll": "Ersättare",
+          "från": "2023-01-16",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Kommunfullmäktige",
+          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
+          "roll": "Ersättare",
+          "från": "2026-12-09",
+          "till": "2030-10-14"
+        },
+        {
+          "organisation": "Tekniska nämnden",
+          "organisationId": "91d68997-a3ca-4127-b57b-69f6188fd92e",
+          "roll": "Ledamot",
+          "från": "2023-01-01",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Valnämnden",
+          "organisationId": "21561db6-5347-41fb-94de-17ec0f7784ba",
+          "roll": "Ersättare",
+          "från": "2023-01-01",
           "till": "2026-12-31"
         }
       ],
@@ -4415,13 +4443,6 @@
           "roll": "Vice ordförande",
           "från": "2023-02-01",
           "till": "2026-12-31"
-        },
-        {
-          "organisation": "Miljönämndens arbetsutskott",
-          "organisationId": "8cd4131c-6120-42db-a357-d5480510319f",
-          "roll": "Ersättare",
-          "från": "2026-03-17",
-          "till": "2026-12-23"
         }
       ],
       "mandatperioder": [],
@@ -4799,13 +4820,6 @@
       "email": "fredrik.nordwall@molndal.se",
       "uppdrag": [
         {
-          "organisation": "Miljönämndens arbetsutskott",
-          "organisationId": "8cd4131c-6120-42db-a357-d5480510319f",
-          "roll": "Ersättare",
-          "från": "2026-03-17",
-          "till": "2026-12-23"
-        },
-        {
           "organisation": "Miljönämnden",
           "organisationId": "5268e011-738a-4432-b517-4cd88e36c885",
           "roll": "Ledamot",
@@ -4853,31 +4867,6 @@
           "organisationId": "cf1d71c6-4d41-4faf-aae3-3f1c156df106",
           "roll": "Ersättare",
           "från": "2023-01-01",
-          "till": "2026-12-31"
-        }
-      ],
-      "mandatperioder": [],
-      "närstående": null
-    },
-    {
-      "id": "b008ec51-c3de-43f6-ae6f-e80628d66e8e",
-      "förnamn": "Mats",
-      "efternamn": "Billing",
-      "parti": "M",
-      "email": "mats.billing@molndal.se",
-      "uppdrag": [
-        {
-          "organisation": "Nämndemän",
-          "organisationId": "6697dede-1a85-4f5c-8241-0f28883b5273",
-          "roll": "Nämndeman",
-          "från": "2024-10-16",
-          "till": "2027-12-31"
-        },
-        {
-          "organisation": "Miljönämnden",
-          "organisationId": "5268e011-738a-4432-b517-4cd88e36c885",
-          "roll": "Ersättare",
-          "från": "2024-11-27",
           "till": "2026-12-31"
         }
       ],
@@ -5580,45 +5569,6 @@
           "organisationId": "91d68997-a3ca-4127-b57b-69f6188fd92e",
           "roll": "Ledamot",
           "från": "2025-02-20",
-          "till": "2026-12-31"
-        }
-      ],
-      "mandatperioder": [],
-      "närstående": null
-    },
-    {
-      "id": "766e26c5-e21b-49ee-baf6-a3b4315f4130",
-      "förnamn": "Lars Gunnar",
-      "efternamn": "Månsson",
-      "parti": "L",
-      "email": "lars.gunnar.mansson@molndal.se",
-      "uppdrag": [
-        {
-          "organisation": "Nämndemän",
-          "organisationId": "6697dede-1a85-4f5c-8241-0f28883b5273",
-          "roll": "Nämndeman",
-          "från": "2024-01-01",
-          "till": "2027-12-31"
-        },
-        {
-          "organisation": "Tekniska nämndens arbetsutskott",
-          "organisationId": "2855de60-7ff6-4756-89ac-721dc3d964d9",
-          "roll": "Ersättare",
-          "från": "2023-01-16",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Tekniska nämnden",
-          "organisationId": "91d68997-a3ca-4127-b57b-69f6188fd92e",
-          "roll": "Ledamot",
-          "från": "2023-01-01",
-          "till": "2026-12-31"
-        },
-        {
-          "organisation": "Valnämnden",
-          "organisationId": "21561db6-5347-41fb-94de-17ec0f7784ba",
-          "roll": "Ersättare",
-          "från": "2023-01-01",
           "till": "2026-12-31"
         }
       ],
@@ -6361,17 +6311,17 @@
       "närstående": null
     },
     {
-      "id": "05058f30-8009-42da-97ef-bb9ad64d10e3",
-      "förnamn": "Ronny Ivar",
-      "efternamn": "Lindqvist",
+      "id": "a3698dca-2860-4d80-9645-3350e7556b54",
+      "förnamn": "",
+      "efternamn": "Vakant",
       "parti": "V",
-      "email": "ronny.lindqvist@molndal.se",
+      "email": null,
       "uppdrag": [
         {
           "organisation": "Gunnebo Slott och Trädgårdar AB",
           "organisationId": "9e8ab063-e27a-4ccc-88c4-1f40e6ece807",
           "roll": "Ledamot",
-          "från": "2026-04-23",
+          "från": "2026-12-12",
           "till": "2027-04-21"
         }
       ],
@@ -6701,6 +6651,98 @@
       ],
       "mandatperioder": [],
       "närstående": null
+    },
+    {
+      "id": "4723a379-84b7-46ff-83d8-f0aa9fe2fa4e",
+      "förnamn": "",
+      "efternamn": "Vakant",
+      "parti": "M",
+      "email": null,
+      "uppdrag": [
+        {
+          "organisation": "Kommunfullmäktige",
+          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
+          "roll": "Ledamot",
+          "från": "2026-11-19",
+          "till": "2030-10-14"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null,
+      "historisk": true
+    },
+    {
+      "id": "d2f215f4-a827-4a0f-aa93-d564c846a236",
+      "förnamn": "Elin",
+      "efternamn": "Andersson",
+      "parti": "L",
+      "email": "elin.andersson@molndal.se",
+      "uppdrag": [
+        {
+          "organisation": "Kvarnfallet Mölndal AB",
+          "organisationId": "44fb3e4c-fdba-477d-ae8d-4d8270412a0b",
+          "roll": "Vice ordförande",
+          "från": "2026-04-23",
+          "till": "2027-04-21"
+        },
+        {
+          "organisation": "Kommunfullmäktige",
+          "organisationId": "2ef7597f-cfae-468c-bb0e-24aaf0764657",
+          "roll": "Ledamot",
+          "från": "2026-10-15",
+          "till": "2030-10-14"
+        },
+        {
+          "organisation": "Luftvårdsförbundet i Göteborgsregionen, styrelsen",
+          "organisationId": "6b63beec-7f96-4ea4-8fef-fd4f26bec661",
+          "roll": "Ersättare",
+          "från": "2026-04-24",
+          "till": "2027-04-30"
+        },
+        {
+          "organisation": "Förvaltningshögskolans råd",
+          "organisationId": "b5b7da49-205b-4113-af87-954a41cf9e1e",
+          "roll": "Ersättare",
+          "från": "2023-01-25",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Göteborgsregionens förbundsstyrelse",
+          "organisationId": "8f053af5-8daa-4ef4-bfdc-a50d57ca3494",
+          "roll": "Ledamot",
+          "från": "2023-01-01",
+          "till": "2026-12-31"
+        },
+        {
+          "organisation": "Krisledningsnämnden",
+          "organisationId": "3f13d061-8709-435f-8ab8-af70ad5974f0",
+          "roll": "Vice ordförande",
+          "från": "2023-01-01",
+          "till": "2026-12-31"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null,
+      "historisk": true
+    },
+    {
+      "id": "05058f30-8009-42da-97ef-bb9ad64d10e3",
+      "förnamn": "Ronny Ivar",
+      "efternamn": "Lindqvist",
+      "parti": "V",
+      "email": "ronny.lindqvist@molndal.se",
+      "uppdrag": [
+        {
+          "organisation": "Gunnebo Slott och Trädgårdar AB",
+          "organisationId": "9e8ab063-e27a-4ccc-88c4-1f40e6ece807",
+          "roll": "Ledamot",
+          "från": "2026-04-23",
+          "till": "2027-04-21"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null,
+      "historisk": true
     },
     {
       "id": "878587f5-8338-4f3e-a773-193978b992d3",

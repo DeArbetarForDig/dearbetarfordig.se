@@ -1,12 +1,12 @@
 {
   "kommun": "goteborg",
   "källa": "https://politiker.goteborg.se/",
-  "hämtad": "2026-12-07T19:03:46.257Z",
+  "hämtad": "2026-12-30T12:07:48.690Z",
   "mandatperiod": {
     "från": "2022-10-15",
     "till": "2026-10-14"
   },
-  "antal": 988,
+  "antal": 989,
   "politiker": [
     {
       "id": "41da29fe-8f66-4579-a78d-608c757fb23f",
@@ -397,9 +397,9 @@
     {
       "id": "e4eafc88-5ccc-4c13-8245-5e2b5238e9a9",
       "förnamn": "Bengt Arne",
-      "efternamn": "Reinholdson",
+      "efternamn": "Reinholdsson",
       "parti": "S",
-      "email": "bengt.arne.reinholdsson@politiker.goteborg.se",
+      "email": "bengtarne.reinholdson@gmail.com",
       "uppdrag": [
         {
           "organisation": "Borgerlig vigsel, Vigselförrättare",
@@ -604,7 +604,7 @@
       "förnamn": "Björn",
       "efternamn": "Oxe",
       "parti": "M",
-      "email": "mail@bjornoxe.se",
+      "email": "bjorn.oxe@politiker.goteborg.se",
       "uppdrag": [
         {
           "organisation": "Borgerlig vigsel, Vigselförrättare",
@@ -1872,7 +1872,7 @@
       "förnamn": "Emmyly",
       "efternamn": "Bönfors Jansson",
       "parti": "C",
-      "email": "emmyly.bonfors@stadshuset.goteborg.se",
+      "email": "emmyly.bonfors@politiker.goteborg.se",
       "uppdrag": [
         {
           "organisation": "Göteborgs Stads stadsbyggnadsnämnd",
@@ -2570,13 +2570,6 @@
       "email": "anders.sundberg@politiker.goteborg.se",
       "uppdrag": [
         {
-          "organisation": "BRG, Business Region Göteborg AB",
-          "organisationId": "dd5d9562-531e-49f2-a6ca-82d3b78e5565",
-          "roll": "Ledamot",
-          "från": "2026-03-03",
-          "till": "2027-03-31"
-        },
-        {
           "organisation": "Stiftelsen Svenska Mässans Huvudmannaråd",
           "organisationId": "b58e6241-2167-43b6-b8c3-dcd3fd11fcd5",
           "roll": "Ledamot",
@@ -2596,13 +2589,6 @@
           "roll": "Ledamot",
           "från": "2023-01-01",
           "till": "2026-12-31"
-        },
-        {
-          "organisation": "Higab AB",
-          "organisationId": "32933b10-65ab-4ff5-ba8c-94c987cd10f8",
-          "roll": "Ledamot",
-          "från": "2026-03-11",
-          "till": "2027-03-31"
         }
       ],
       "mandatperioder": [
@@ -3754,6 +3740,13 @@
           "roll": "Ersättare",
           "från": "2026-12-01",
           "till": "2030-11-30"
+        },
+        {
+          "organisation": "Higab AB",
+          "organisationId": "32933b10-65ab-4ff5-ba8c-94c987cd10f8",
+          "roll": "Ledamot",
+          "från": "2026-12-10",
+          "till": "2027-03-31"
         }
       ],
       "mandatperioder": [
@@ -5533,6 +5526,13 @@
       "email": "emma.svensson@politiker.goteborg.se",
       "uppdrag": [
         {
+          "organisation": "Bostads AB Poseidon",
+          "organisationId": "38a5dfb3-29eb-4940-a213-77cc3820f968",
+          "roll": "Ledamot",
+          "från": "2026-12-10",
+          "till": "2027-03-31"
+        },
+        {
           "organisation": "Kommunfullmäktige, alfabetisk ordning",
           "organisationId": "8f8da821-ebcd-4d1a-8a91-b1427de24de5",
           "roll": "Ledamot",
@@ -6961,6 +6961,13 @@
           "roll": "Ersättare",
           "från": "2026-10-15",
           "till": "2030-10-14"
+        },
+        {
+          "organisation": "BRG, Business Region Göteborg AB",
+          "organisationId": "dd5d9562-531e-49f2-a6ca-82d3b78e5565",
+          "roll": "Ledamot",
+          "från": "2026-12-10",
+          "till": "2027-03-31"
         }
       ],
       "mandatperioder": [],
@@ -8006,9 +8013,9 @@
       "närstående": null
     },
     {
-      "id": "54a4e146-d3c1-4c05-bb7d-ddc8b2a09686",
-      "förnamn": "Jonathan",
-      "efternamn": "Sjölander",
+      "id": "69e8b18a-5673-4e50-9073-f5c41fac30f9",
+      "förnamn": "Lyamba",
+      "efternamn": "Palmér",
       "parti": "V",
       "email": null,
       "uppdrag": [
@@ -8016,7 +8023,7 @@
           "organisation": "Stiftelsen Göteborgs Studentbostäder (SGS)",
           "organisationId": "0e0e7bc9-0066-4424-ab78-45aed456868d",
           "roll": "Ledamot",
-          "från": "2025-04-24",
+          "från": "2026-12-10",
           "till": "2026-12-31"
         }
       ],
@@ -9482,10 +9489,10 @@
     },
     {
       "id": "e18a550b-c6e0-4f38-8f26-e5c1c97f817e",
-      "förnamn": "Oskar",
+      "förnamn": "Oskar Nesic",
       "efternamn": "Andersson",
       "parti": "S",
-      "email": "oskar.andersson@politiker.goteborg.se",
+      "email": "oskar.nesic.andersson@politiker.goteborg.se",
       "uppdrag": [
         {
           "organisation": "Göteborgs Stads exploateringsnämnd",
@@ -10874,7 +10881,7 @@
       "förnamn": "Louise",
       "efternamn": "Wismeier Thörnqvist",
       "parti": "MP",
-      "email": null,
+      "email": "louise.wismeier.thornqvist@politiker.goteborg.se",
       "uppdrag": [
         {
           "organisation": "Göteborgs Stads förskolenämnd",
@@ -12749,7 +12756,7 @@
       "förnamn": "Julia",
       "efternamn": "Holmberg",
       "parti": "V",
-      "email": null,
+      "email": "julia.holmberg@politiker.goteborg.se",
       "uppdrag": [
         {
           "organisation": "Göteborgs Stads nämnd för arbetsmarknad och vuxenutbildning",
@@ -14080,13 +14087,6 @@
       "parti": "V",
       "email": "christian.de.souza@politiker.goteborg.se",
       "uppdrag": [
-        {
-          "organisation": "Bostads AB Poseidon",
-          "organisationId": "38a5dfb3-29eb-4940-a213-77cc3820f968",
-          "roll": "Ledamot",
-          "från": "2026-03-03",
-          "till": "2027-03-31"
-        },
         {
           "organisation": "Göteborgs Stads socialnämnd Hisingen",
           "organisationId": "68aa8237-adf0-453b-9731-1b399f0a46f6",
@@ -16780,6 +16780,13 @@
           "roll": "Ledamot",
           "från": "2023-01-01",
           "till": "2026-12-31"
+        },
+        {
+          "organisation": "Stiftelsen J C E Nolleroths donationsfond",
+          "organisationId": "7b94195d-cd7a-498a-9db0-5477ac1e6569",
+          "roll": "Ledamot",
+          "från": "2026-12-10",
+          "till": "2026-12-31"
         }
       ],
       "mandatperioder": [],
@@ -18629,35 +18636,6 @@
         }
       ],
       "mandatperioder": [],
-      "närstående": null
-    },
-    {
-      "id": "5ec70e04-c065-4e04-82b5-aaf4b2cd8836",
-      "förnamn": "Mait",
-      "efternamn": "Hjertkvist",
-      "parti": "M",
-      "email": "mait.hjertkvist@politiker.goteborg.se",
-      "uppdrag": [
-        {
-          "organisation": "Stiftelsen J C E Nolleroths donationsfond",
-          "organisationId": "7b94195d-cd7a-498a-9db0-5477ac1e6569",
-          "roll": "Ledamot",
-          "från": "2026-01-01",
-          "till": "2026-12-31"
-        }
-      ],
-      "mandatperioder": [
-        {
-          "period": "2018-2022",
-          "roll": "förtroendevald",
-          "källa": "Wayback Machine"
-        },
-        {
-          "period": "2022-2026",
-          "roll": "förtroendevald",
-          "källa": "politiker.goteborg.se"
-        }
-      ],
       "närstående": null
     },
     {
@@ -23190,6 +23168,55 @@
       ],
       "mandatperioder": [],
       "närstående": null
+    },
+    {
+      "id": "54a4e146-d3c1-4c05-bb7d-ddc8b2a09686",
+      "förnamn": "Jonathan",
+      "efternamn": "Sjölander",
+      "parti": "V",
+      "email": null,
+      "uppdrag": [
+        {
+          "organisation": "Stiftelsen Göteborgs Studentbostäder (SGS)",
+          "organisationId": "0e0e7bc9-0066-4424-ab78-45aed456868d",
+          "roll": "Ledamot",
+          "från": "2025-04-24",
+          "till": "2026-12-31"
+        }
+      ],
+      "mandatperioder": [],
+      "närstående": null,
+      "historisk": true
+    },
+    {
+      "id": "5ec70e04-c065-4e04-82b5-aaf4b2cd8836",
+      "förnamn": "Mait",
+      "efternamn": "Hjertkvist",
+      "parti": "M",
+      "email": "mait.hjertkvist@politiker.goteborg.se",
+      "uppdrag": [
+        {
+          "organisation": "Stiftelsen J C E Nolleroths donationsfond",
+          "organisationId": "7b94195d-cd7a-498a-9db0-5477ac1e6569",
+          "roll": "Ledamot",
+          "från": "2026-01-01",
+          "till": "2026-12-31"
+        }
+      ],
+      "mandatperioder": [
+        {
+          "period": "2018-2022",
+          "roll": "förtroendevald",
+          "källa": "Wayback Machine"
+        },
+        {
+          "period": "2022-2026",
+          "roll": "förtroendevald",
+          "källa": "politiker.goteborg.se"
+        }
+      ],
+      "närstående": null,
+      "historisk": true
     },
     {
       "id": "ee872df3-5278-41e3-a1c3-bee3febc7275",
