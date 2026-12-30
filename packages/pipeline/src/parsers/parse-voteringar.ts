@@ -26,6 +26,7 @@ import { execSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { årSedan } from '../ar'
 
 const DATA_DIR = join(import.meta.dirname, '../../../../data')
 const TMP_DIR = join(import.meta.dirname, '../../../../.tmp')
@@ -184,7 +185,7 @@ export function findParagraf(
 
 function getProtokoll(): Array<{ datum: string; url: string }> {
   const found = new Map<string, string>()
-  for (const year of ['2023', '2024', '2025', '2026']) {
+  for (const year of årSedan(2023)) {
     const path = join(DATA_DIR, `beslut/kf-handlingar-${year}.json`)
     if (!existsSync(path)) continue
     const data = JSON.parse(readFileSync(path, 'utf-8'))
