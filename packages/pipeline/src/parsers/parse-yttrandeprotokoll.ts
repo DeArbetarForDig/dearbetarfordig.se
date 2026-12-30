@@ -593,7 +593,7 @@ function getYttrandeUrls(years?: string[]): { datum: string; url: string }[] {
     const data = JSON.parse(readFileSync(path, 'utf-8'))
     for (const s of data.sammanträden || []) {
       for (const h of s.handlingar || []) {
-        if (h.titel?.includes('Yttrandeprotokoll')) {
+        if (h.titel?.toLowerCase().includes('yttrandeprotokoll')) {
           result.push({ datum: s.datum, url: h.url })
           break
         }

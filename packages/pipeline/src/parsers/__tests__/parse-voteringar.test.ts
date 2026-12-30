@@ -88,6 +88,14 @@ describe('parseBilagorText — gammalt format (indenterad VERSAL "BILAGA", enkel
 })
 
 describe('parseBilagorText — skyddsräcken', () => {
+  it('läser avstående även med etiketten "Antal Avstår (räknas för sig)" (sedan 2026-11-26)', () => {
+    const text = GAMMALT_FORMAT.replace('Antal Ja: 2', 'Antal Ja: 1').replace(
+      'Antal Avstår: 0',
+      'Antal Avstår (räknas för sig): 1',
+    )
+    expect(parseBilagorText(text)[0].antal.avstår).toBe(1)
+  })
+
   it('vägrar (throw) när rösträderna överstiger bilagans egen tally — hopklistrade tabeller', () => {
     const trasig = GAMMALT_FORMAT.replace('Antal Ja: 2', 'Antal Ja: 1')
     expect(() => parseBilagorText(trasig)).toThrow(/rösträder men tally/)

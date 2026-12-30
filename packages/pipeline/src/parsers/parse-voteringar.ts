@@ -115,7 +115,8 @@ export function parseBilagorText(text: string, källa = '<text>'): Votering[] {
     const antal = {
       ja: Number.parseInt(jaMatch[1]),
       nej: Number.parseInt(bilaga.match(/Antal Nej:\s*(\d+)/)?.[1] || '0'),
-      avstår: Number.parseInt(bilaga.match(/Antal Avstår:\s*(\d+)/)?.[1] || '0'),
+      // Since 2026-11-26: "Antal Avstår (räknas för sig): 4"
+      avstår: Number.parseInt(bilaga.match(/Antal Avstår[^:\n]*:\s*(\d+)/)?.[1] || '0'),
       frånvarande: Number.parseInt(bilaga.match(/Antal Frånv\w*:\s*(\d+)/)?.[1] || '0'),
     }
     const förväntat = antal.ja + antal.nej + antal.avstår + antal.frånvarande
